@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0a101a">
-  <meta name="description" content="OSWebsite — 将个人主页升级成可交互的操作系统。五种视觉主题，五种设备外壳，丰富的内置应用，零依赖部署。">
+
+
   <meta name="author" content="OSWebsite Contributors">
   <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22a%22%20x1%3D%220%22%20x2%3D%221%22%20y1%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ddfdf4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a3b5ff%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22%2311172c%22%2F%3E%3Crect%20x%3D%229%22%20y%3D%229%22%20width%3D%2246%22%20height%3D%2246%22%20rx%3D%2214%22%20fill%3D%22none%22%20stroke%3D%22url(%23a)%22%20stroke-width%3D%223%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22url(%23a)%22%20stroke-width%3D%226%22%2F%3E%3Ccircle%20cx%3D%2249%22%20cy%3D%2215%22%20r%3D%225%22%20fill%3D%22%23baffdd%22%2F%3E%3C%2Fsvg%3E%0A" type="image/svg+xml">
-  <title>OSWebsite — Your corner of the internet, reimagined.</title>
+
   <style>/*
  * OSWebsite — an original, dependency-free interactive website OS.
  * Interface type: responsive studio + five simulated operating systems.
@@ -44,7 +44,37 @@ body[data-theme="circuit"] .device-shell{--os-wallpaper:radial-gradient(ellipse 
 /* About */
 .app-about{padding-top:21px}.about-cover{height:132px;border-radius:12px;background:radial-gradient(ellipse at 72% 17%,#b1f1d0 0,#457f95 24%,transparent 51%),linear-gradient(125deg,#0d2235,#2f3153 70%,#655a83);color:#e9fff9;position:relative;overflow:hidden;padding:17px}.about-cover-grain{position:absolute;inset:0;background:repeating-linear-gradient(45deg,#ffffff08 0 1px,transparent 1px 7px)}.about-grid-mark{font-size:9px;letter-spacing:1.4px;font-weight:700;position:relative}.about-cover-decoration{position:absolute;font-size:170px;font-weight:100;right:9%;top:-75px;color:#d0fff74f}.about-cover-vertical{position:absolute;right:13px;bottom:14px;font-size:9px;letter-spacing:1px}.about-profile{margin-top:-27px;margin-left:16px;display:flex;align-items:flex-end;gap:15px;position:relative}.about-avatar{width:76px;height:76px;border:5px solid var(--os-window-bg);background:linear-gradient(135deg,#a2f5e1,#8a96c8);border-radius:22px;display:grid;place-items:center;color:#153b3d;font-family:Georgia,serif;font-size:46px;flex:none;position:relative}.about-avatar span{position:absolute;top:-3px;right:5px;font-size:14px;color:#fff}.about-profile h1{font-size:27px;margin:5px 0;letter-spacing:-.9px}.about-profile p{font-size:11px;color:var(--os-window-muted);margin:0}.about-verified{margin-left:auto;align-self:center;font-size:9px;color:#468d82;display:flex;align-items:center;gap:5px;white-space:nowrap}.about-intro{padding:35px 14px 20px;max-width:630px}.about-intro h2{font-size:31px;letter-spacing:-1px;line-height:1.4;margin:12px 0 14px}.about-intro h2 em{font-style:normal;color:#58a999}.about-intro p{font-size:13px;color:var(--os-window-muted);line-height:1.9;max-width:600px}.about-numbers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 14px 32px}.about-numbers>div{border-radius:11px;border:1px solid var(--os-window-border);padding:16px;display:grid;gap:7px}.about-numbers strong{font-size:20px;font-weight:750;letter-spacing:-.5px}.about-numbers span{font-size:10px;color:var(--os-window-muted)}.timeline{padding:10px 10px 20px}.timeline-item{display:grid;grid-template-columns:120px 1fr;gap:18px;margin-bottom:24px}.timeline-item>span{font-size:10px;color:var(--os-window-muted);padding-top:4px}.timeline-item>div{border-left:2px solid #73c7b5;padding-left:18px;position:relative}.timeline-item>div:before{content:"";position:absolute;left:-6px;top:4px;width:10px;height:10px;border-radius:50%;background:#78c7b4}.timeline-item h3{font-size:15px;margin:0 0 8px}.timeline-item p{font-size:12px;line-height:1.7;margin:0;color:var(--os-window-muted)}.about-end{margin:10px 0 0;padding:15px;border-radius:9px;background:#83c6b81b;display:flex;align-items:center;justify-content:space-between;font-family:Georgia,serif;font-size:15px}
 /* Projects */
-.app-hero{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--os-window-border);padding-bottom:28px;margin-bottom:19px}.app-hero h1{font-size:45px;margin:11px 0 8px}.app-hero p{font-size:12px;color:var(--os-window-muted);margin:0}.hero-stat{text-align:right;display:flex;flex-direction:column;align-items:end;gap:4px;color:var(--os-window-muted)}.hero-stat span{font-size:9px;line-height:1.4;letter-spacing:1px}.hero-stat strong{font-family:Georgia,serif;color:var(--os-window-text);font-size:58px;line-height:1;font-weight:400}.filter-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.filter-tabs{display:flex;gap:6px;flex-wrap:wrap}.filter-tab{padding:8px 12px;border-radius:7px;background:transparent;border:1px solid var(--os-window-border);font-size:11px;color:var(--os-window-muted)}.filter-tab.selected{color:#ecfffa;background:#263f3f;border-color:#263f3f}.result-count{font-size:10px;color:var(--os-window-muted);white-space:nowrap}.projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.project-card{border:1px solid var(--os-window-border);border-radius:10px;overflow:hidden;position:relative;background:var(--os-window-bg)}.project-card:hover{box-shadow:0 10px 24px #192e3c1f;transform:translateY(-2px)}.project-card-click{text-align:left;width:100%;display:block;padding:0}.project-thumb,.project-detail-art{background:#d8e9e3;height:137px;position:relative;overflow:hidden;color:#fff}.project-thumb:after,.project-detail-art:after{content:"";position:absolute;width:160px;height:160px;right:-43px;bottom:-93px;border-radius:50%;border:35px solid #ffffff1c}.tone-mint{background:linear-gradient(145deg,#0c4c56,#2f988c 59%,#b5ebc4)}.tone-violet{background:linear-gradient(145deg,#272c67,#7151a9 65%,#b69fc8)}.tone-orange{background:linear-gradient(145deg,#583a2b,#c88c61 65%,#f1cf9c)}.tone-blue{background:linear-gradient(145deg,#14344e,#427ca7 62%,#a3d9f6)}.tone-gold{background:linear-gradient(145deg,#353c20,#9e9256 65%,#e4d59f)}.tone-pink{background:linear-gradient(145deg,#4d2e4e,#b66386 65%,#f3c1ba)}.project-watermark{position:absolute;font-size:190px;right:-15px;bottom:-84px;color:#ffffff1b;line-height:1}.project-thumb-symbol{position:absolute;left:18px;bottom:12px;font-size:60px;font-weight:300;font-family:Georgia,serif}.project-thumb-tag{position:absolute;top:15px;left:16px;font-size:9px;letter-spacing:1px;border:1px solid #ffffff66;border-radius:20px;padding:5px 8px}.project-meta{padding:14px 14px 17px}.project-kind{font-size:9px;color:var(--os-window-muted)}.project-meta h3{font-size:17px;letter-spacing:-.4px;margin:7px 0 7px}.project-meta p{font-size:11px;color:var(--os-window-muted);margin:0;line-height:1.5;min-height:20px}.project-more{position:absolute;right:12px;bottom:16px;color:var(--os-window-muted);padding:3px}.project-more:hover{color:var(--os-window-text)}.project-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:24px 0 0;font-size:10px;color:var(--os-window-muted)}.project-footer a{color:#449e88;display:flex;align-items:center;gap:5px;font-weight:700}.project-detail-art{height:205px;border-radius:12px;display:flex;flex-direction:column;justify-content:flex-end;padding:23px;margin-bottom:29px}.project-detail-no{position:absolute;top:17px;left:19px;font-size:9px;letter-spacing:2px}.project-detail-symbol{position:absolute;right:65px;top:15px;font-size:120px;color:#ffffff36}.project-detail-art strong{font-size:43px;letter-spacing:-2px;line-height:1}.project-detail h1{margin-top:15px}.project-detail p{max-width:570px;font-size:14px;line-height:1.9;color:var(--os-window-muted)}.detail-disclaimer{border-top:1px solid var(--os-window-border);font-size:11px;color:var(--os-window-muted);margin-top:23px;padding-top:20px;line-height:1.5}
+.app-hero{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--os-window-border);padding-bottom:28px;margin-bottom:19px}.app-hero h1{font-size:45px;margin:11px 0 8px}.app-hero p{font-size:12px;color:var(--os-window-muted);margin:0}.hero-stat{text-align:right;display:flex;flex-direction:column;align-items:end;gap:4px;color:var(--os-window-muted)}.hero-stat span{font-size:9px;line-height:1.4;letter-spacing:1px}.hero-stat strong{font-family:Georgia,serif;color:var(--os-window-text);font-size:58px;line-height:1;font-weight:400}.filter-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:20px}.filter-tabs{display:flex;gap:6px;flex-wrap:wrap}.filter-tab{padding:8px 12px;border-radius:7px;background:transparent;border:1px solid var(--os-window-border);font-size:11px;color:var(--os-window-muted)}.filter-tab.selected{color:#ecfffa;background:#263f3f;border-color:#263f3f}.result-count{font-size:10px;color:var(--os-window-muted);white-space:nowrap}.projects-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.project-card{border:1px solid var(--os-window-border);border-radius:10px;overflow:hidden;position:relative;background:var(--os-window-bg)}html:lang(en) .app-projects .app-hero h1 em{margin-inline-start:.18em}
+.window-titlebar .window-buttons{gap:1px;margin-left:-6px}
+.window-titlebar .window-buttons button{width:30px;height:30px;padding:8px;border:0;background-clip:content-box}
+.os-window :is(button,a,input,textarea,select):focus-visible{outline:3px solid var(--os-window-text);outline-offset:1px}
+.os-window .window-titlebar .window-buttons button:focus-visible{outline-offset:-2px}
+.os-window .project-card-click:focus-visible{outline-offset:-3px;border-radius:9px}
+.os-window .window-titlebar :is(.mobile-back,.mobile-window-dots):focus-visible{outline-offset:-3px;border-radius:8px}
+.os-window .project-card:focus-within{border-color:var(--os-window-text)}
+.window-titlebar .window-title-actions button{min-width:32px;min-height:32px}
+.mobile-window .mobile-back,.mobile-window .mobile-window-dots{min-height:44px;min-width:44px;font-size:14px}
+.mobile-window .window-title-center{font-size:13px;max-width:42%;white-space:nowrap}
+.mobile-window .window-title-center>span:last-child{overflow:hidden;text-overflow:ellipsis}
+.mobile-window .project-detail,.mobile-window .gallery-page{padding:12px 18px 28px}
+.mobile-window .project-detail .back-link{min-height:44px;font-size:14px;margin-bottom:8px}
+.mobile-window .project-detail h1{font-size:31px;letter-spacing:-1px;overflow-wrap:anywhere}
+.mobile-window .project-detail-art{padding:16px;min-height:164px;height:auto;padding-top:68px}
+.mobile-window .project-detail-art strong{font-size:30px;line-height:1.08;letter-spacing:-1px;overflow-wrap:anywhere}
+.mobile-window .project-detail-art .project-detail-no{overflow-wrap:anywhere;right:10px}
+.mobile-window .app-projects{padding:22px 18px}
+.mobile-window .app-projects .app-hero{gap:12px;padding-bottom:18px}
+.mobile-window .app-projects .app-hero h1{font-size:31px;letter-spacing:-1px;overflow-wrap:anywhere}
+.mobile-window .app-projects .hero-stat strong{font-size:40px}
+.mobile-window .app-projects .filter-toolbar{align-items:start;flex-direction:column}
+.mobile-window .app-projects .filter-tab{min-height:40px;padding:7px 10px;font-size:13px}
+.mobile-window .app-projects .result-count{font-size:13px}
+.mobile-window .projects-grid{grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr));gap:10px}
+.mobile-window .project-meta{padding:14px 12px 36px;overflow-wrap:anywhere}
+.mobile-window .project-meta p{font-size:13px}
+.mobile-window .project-thumb-tag{left:8px;max-width:calc(100% - 16px);overflow-wrap:anywhere}
+.mobile-window .project-more{bottom:4px;right:6px;padding:8px}
+.project-card:hover{box-shadow:0 10px 24px #192e3c1f;transform:translateY(-2px)}.project-card-click{text-align:left;width:100%;display:block;padding:0}.project-thumb,.project-detail-art{background:#d8e9e3;height:137px;position:relative;overflow:hidden;color:#fff}.project-thumb:after,.project-detail-art:after{content:"";position:absolute;width:160px;height:160px;right:-43px;bottom:-93px;border-radius:50%;border:35px solid #ffffff1c}.tone-mint{background:linear-gradient(145deg,#0c4c56,#2f988c 59%,#b5ebc4)}.tone-violet{background:linear-gradient(145deg,#272c67,#7151a9 65%,#b69fc8)}.tone-orange{background:linear-gradient(145deg,#583a2b,#c88c61 65%,#f1cf9c)}.tone-blue{background:linear-gradient(145deg,#14344e,#427ca7 62%,#a3d9f6)}.tone-gold{background:linear-gradient(145deg,#353c20,#9e9256 65%,#e4d59f)}.tone-pink{background:linear-gradient(145deg,#4d2e4e,#b66386 65%,#f3c1ba)}.project-watermark{position:absolute;font-size:190px;right:-15px;bottom:-84px;color:#ffffff1b;line-height:1}.project-thumb-symbol{position:absolute;left:18px;bottom:12px;font-size:60px;font-weight:300;font-family:Georgia,serif}.project-thumb-tag{position:absolute;top:15px;left:16px;font-size:9px;letter-spacing:1px;border:1px solid #ffffff66;border-radius:20px;padding:5px 8px}.project-meta{padding:14px 14px 17px}.project-kind{font-size:9px;color:var(--os-window-muted)}.project-meta h3{font-size:17px;letter-spacing:-.4px;margin:7px 0 7px}.project-meta p{font-size:11px;color:var(--os-window-muted);margin:0;line-height:1.5;min-height:20px}.project-more{position:absolute;right:12px;bottom:16px;color:var(--os-window-muted);padding:3px}.project-more:hover{color:var(--os-window-text)}.project-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:24px 0 0;font-size:10px;color:var(--os-window-muted)}.project-footer a{color:#449e88;display:flex;align-items:center;gap:5px;font-weight:700}.project-detail-art{height:205px;border-radius:12px;display:flex;flex-direction:column;justify-content:flex-end;padding:23px;margin-bottom:29px}.project-detail-no{position:absolute;top:17px;left:19px;font-size:9px;letter-spacing:2px}.project-detail-symbol{position:absolute;right:65px;top:15px;font-size:120px;color:#ffffff36}.project-detail-art strong{font-size:43px;letter-spacing:-2px;line-height:1}.project-detail h1{margin-top:15px}.project-detail p{max-width:570px;font-size:14px;line-height:1.9;color:var(--os-window-muted)}.detail-disclaimer{border-top:1px solid var(--os-window-border);font-size:11px;color:var(--os-window-muted);margin-top:23px;padding-top:20px;line-height:1.5}
 /* Finder */
 .file-manager{display:grid;grid-template-columns:175px minmax(0,1fr);min-height:100%;font-size:12px}.file-sidebar{background:#dae4ec6b;border-right:1px solid var(--os-window-border);padding:28px 11px;display:flex;flex-direction:column;gap:5px}.file-sidebar>span{font-size:10px;color:var(--os-window-muted);font-weight:750;margin:4px 11px 10px}.file-sidebar button{display:flex;align-items:center;gap:9px;font-size:11px;color:var(--os-window-muted);padding:10px 12px;text-align:left;border-radius:7px}.file-sidebar button.active{background:#b2cbc977;color:#315d5a;font-weight:700}.file-sidebar hr{border:0;border-top:1px solid var(--os-window-border);width:100%;margin:14px 0}.file-location{font-size:10px;padding:10px 12px;color:var(--os-window-muted);display:flex;gap:7px;align-items:center}.file-storage{margin-top:auto;padding:10px;font-size:10px;color:var(--os-window-muted)}.file-storage>div{height:5px;background:#bbc4d0;border-radius:6px;overflow:hidden;margin-bottom:9px}.file-storage i{display:block;width:31%;height:100%;background:#75c6b9;border-radius:6px}.file-storage small{font-size:9px}.file-content{padding:26px 27px}.file-breadcrumb{display:flex;align-items:center;gap:10px;color:var(--os-window-muted);font-size:11px}.file-breadcrumb b{color:var(--os-window-text)}.file-sort{margin-left:auto;font-size:9px}.file-feature{background:linear-gradient(115deg,#c0eae1,#d6d9f4);border-radius:11px;padding:17px 20px;display:flex;gap:15px;align-items:center;margin:23px 0 27px;color:#22434d}.file-feature>span{font-size:34px}.file-feature strong{display:block;font-size:15px}.file-feature small{display:block;font-size:11px;margin-top:5px}.files-section-title{display:flex;justify-content:space-between;font-size:12px;font-weight:750;margin-bottom:17px}.files-section-title span{font-size:10px;font-weight:400;color:var(--os-window-muted)}.files-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:19px}.file-tile{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}.file-icon{width:70px;height:60px;border-radius:8px;display:grid;place-items:center;color:#f3fffb;box-shadow:0 6px 15px #0001}.file-tile>span{font-size:10px;font-weight:750;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.file-tile small{font-size:9px;color:var(--os-window-muted)}
 /* Gallery CSS art */
@@ -64,7 +94,12 @@ body[data-theme="circuit"] .device-shell{--os-wallpaper:radial-gradient(ellipse 
 /* Settings app */
 .settings-page{display:grid;grid-template-columns:215px minmax(0,1fr);height:100%;min-height:300px}.settings-left{border-right:1px solid var(--os-window-border);background:#dbe4e977;padding:21px 12px;display:flex;flex-direction:column}.settings-header{display:flex;align-items:center;gap:11px;padding:5px 9px 30px}.settings-header>.icon{color:#477f86}.settings-header strong{display:block;font-size:12px}.settings-header small{display:block;font-size:9px;color:var(--os-window-muted);margin-top:3px}.settings-left>button{display:flex;gap:11px;padding:12px;border-radius:8px;align-items:center;text-align:left;font-size:11px;color:var(--os-window-muted)}.settings-left>button.active{background:#b2d5cd7a;color:#38796d;font-weight:760}.settings-version{margin-top:auto;padding:9px;font-size:10px;line-height:1.6;color:var(--os-window-muted)}.settings-content{padding:30px 31px;overflow:auto}.settings-content h1{font-size:25px;margin:0 0 8px}.settings-content>p{font-size:11px;line-height:1.7;color:var(--os-window-muted);margin:0 0 27px}.settings-content section{padding-top:16px;border-top:1px solid var(--os-window-border);margin:0 0 20px}.settings-content section>h3{display:flex;justify-content:space-between;font-size:13px;margin:0 0 16px}.settings-content section>h3 span{font-size:10px;color:var(--os-window-muted);letter-spacing:1px}.settings-themes{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.settings-theme{min-width:0;text-align:center;padding:5px;border:1px solid transparent;border-radius:7px;display:flex;align-items:center;flex-direction:column}.settings-theme.active{border-color:#6ebba7}.settings-theme-preview{width:100%;aspect-ratio:1/1;border-radius:8px;box-shadow:0 3px 13px #0002}.settings-theme>span:nth-child(2){font-size:9px;white-space:nowrap;margin-top:8px}.settings-theme small{font-size:8px;color:var(--os-window-muted);margin-top:3px}.settings-devices{display:flex;gap:7px;flex-wrap:wrap}.settings-devices button{border:1px solid var(--os-window-border);border-radius:8px;padding:9px 11px;display:flex;align-items:center;gap:8px;font-size:10px}.settings-devices button.active{background:#d7f6e7;color:#337a6e;border-color:#77b8a9}.settings-rows .settings-toggle{border-bottom:1px solid var(--os-window-border)}
 /* Command palette and notifications */
-.palette-overlay{position:fixed;inset:0;z-index:1000;background:#050a13bb;backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding:17vh 15px 30px}.palette-dialog{width:min(580px,100%);max-height:70vh;overflow:hidden;background:#151e2a;color:#e8f1f7;border-radius:14px;border:1px solid #45566b;box-shadow:0 30px 100px #000b;display:flex;flex-direction:column}.palette-search{height:67px;border-bottom:1px solid #374459;display:flex;gap:13px;align-items:center;padding:0 20px;color:#9cb5c2}.palette-search input{min-width:0;flex:1;border:0;outline:0;color:#f4fbff;font-size:15px;background:transparent}.palette-search input::placeholder{color:#687b90}.palette-search>span{font-size:10px;border:1px solid #536074;padding:4px 6px;border-radius:5px}.palette-results{flex:1;overflow:auto;padding:10px}.palette-result{width:100%;display:flex;gap:13px;align-items:center;padding:10px 13px;text-align:left;border-radius:9px;color:#dee8f1}.palette-result:hover,.palette-result.palette-selected{background:#243348}.palette-result>.app-glyph{width:36px;height:36px;border-radius:10px}.palette-result>span:nth-child(2){display:grid;gap:4px;flex:1}.palette-result strong{font-size:12px}.palette-result small{font-size:10px;color:#91a0b6}.palette-result>.icon{color:#6f839d}.palette-empty{padding:25px;text-align:center;color:#8293a8;font-size:13px}.palette-hint{border-top:1px solid #354358;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#71869b}#toast-root{position:fixed;right:25px;bottom:25px;z-index:2000;pointer-events:none}.toast{background:#20382f;color:#d5fbe4;border:1px solid #6ebba3;padding:13px 17px;border-radius:10px;display:flex;align-items:center;gap:10px;box-shadow:0 15px 45px #0007;font-size:12px;animation:toast-in .2s ease-out}@keyframes toast-in{from{transform:translateY(9px);opacity:0}to{transform:translateY(0);opacity:1}}
+.palette-overlay{position:fixed;inset:0;z-index:1000;background:#050a13bb;backdrop-filter:blur(6px);display:flex;align-items:flex-start;justify-content:center;padding:17vh 15px 30px}.palette-dialog{width:min(580px,100%);max-height:70vh;overflow:hidden;background:#151e2a;color:#e8f1f7;border-radius:14px;border:1px solid #45566b;box-shadow:0 30px 100px #000b;display:flex;flex-direction:column}.palette-search{height:67px;border-bottom:1px solid #374459;display:flex;gap:13px;align-items:center;padding:0 20px;color:#9cb5c2}.palette-search input{min-width:0;flex:1;border:0;outline:0;color:#f4fbff;font-size:15px;background:transparent}.palette-search input::placeholder{color:#abbccc}.palette-search>span{font-size:10px;border:1px solid #536074;padding:4px 6px;border-radius:5px}.palette-results{flex:1;overflow:auto;padding:10px}.palette-result{width:100%;display:flex;gap:13px;align-items:center;padding:10px 13px;text-align:left;border-radius:9px;color:#dee8f1}.palette-result:hover,.palette-result.palette-selected{background:#243348}.palette-result>.app-glyph{width:36px;height:36px;border-radius:10px}.palette-result>span:nth-child(2){display:grid;gap:4px;flex:1}.palette-result strong{font-size:12px}.palette-result small{font-size:10px;color:#91a0b6}.palette-result>.icon{color:#6f839d}.palette-empty{padding:20px;text-align:center;color:#bfd0df;font-size:14px}
+.palette-empty button{display:block;margin:10px auto 0;min-height:42px;padding:6px 15px;background:#243348;color:white;border-radius:7px}
+.palette-result>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+.palette-hint{gap:10px;flex-wrap:wrap}
+@media(max-width:420px){.palette-search{gap:6px;padding:0 10px}.palette-search input{font-size:16px}.palette-hint>span:first-child{display:none}}
+.palette-hint{border-top:1px solid #354358;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;font-size:10px;color:#71869b}#toast-root{position:fixed;right:25px;bottom:25px;z-index:2000;pointer-events:none}.toast{background:#20382f;color:#d5fbe4;border:1px solid #6ebba3;padding:13px 17px;border-radius:10px;display:flex;align-items:center;gap:10px;box-shadow:0 15px 45px #0007;font-size:12px;animation:toast-in .2s ease-out}@keyframes toast-in{from{transform:translateY(9px);opacity:0}to{transform:translateY(0);opacity:1}}
 /* Public visitor mode */
 .viewer-stage{height:100dvh;width:100%;overflow:hidden;background:#0b1421;position:relative}.viewer-stage #device-host{position:absolute;inset:0;border-radius:0;box-shadow:none}.viewer-stage .stage-viewport{width:100%;height:100%}.viewer-controls{position:fixed;right:16px;bottom:18px;display:flex;gap:6px;z-index:210;border-radius:12px;background:#142336c2;backdrop-filter:blur(15px);padding:7px;border:1px solid #8ab5c15c;color:#eefcf7}.viewer-controls button{display:flex;align-items:center;gap:6px;padding:8px;border-radius:7px;font-size:11px}.viewer-controls button:hover{background:#ffffff24}.viewer-controls button span{font-size:10px}.viewer-stage .os-window.mobile-window{z-index:25!important}.viewer-stage .device-shell:not(.is-phone) .desktop-content{top:35px}
 /* Responsive studio */
@@ -74,12 +109,496 @@ body[data-theme="circuit"] .device-shell{--os-wallpaper:radial-gradient(ellipse 
 @media(max-height:700px) and (min-width:741px){.preview-top{min-height:87px;padding-top:12px;padding-bottom:11px}.preview-top h1{font-size:23px;margin:5px 0 3px}.preview-top p{font-size:10px}.stage{min-height:200px}.stage-footer{height:34px}}
 @media(max-width:650px){.viewer-stage .device-shell.device-native:not(.is-phone) .desk-welcome{left:24%;width:66%}.viewer-stage .device-shell.device-native:not(.is-phone) .desk-welcome h1{font-size:55px}.viewer-stage .device-shell.device-native:not(.is-phone) .welcome-tagline{font-size:14px}.viewer-stage .device-shell.device-native:not(.is-phone) .desktop-widgets{display:none}.viewer-stage .device-shell.device-native:not(.is-phone) .os-menu-left button{display:none}}
 body[data-motion="off"] *,body[data-motion="off"] *:before,body[data-motion="off"] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Editor frame is independent of the simulated device themes. */
+:root{font-family:"Avenir Next","PingFang SC",sans-serif}
+body[data-mode=studio]{overflow:auto;background:#fafaf9}
+.editor{display:grid;grid-template-columns:345px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;grid-template-areas:"head head" "tools canvas" "footer footer";height:100dvh;min-height:610px;background:#f8f8f6;color:#1c2125;color-scheme:light}
+.editor-top,.editor-actions,.editor-top nav,.editor-name,.editor-top button,.editor-footer,.editor-footer>div,.canvas-info,.canvas-info button,.editor-steps button{display:flex;align-items:center;gap:12px}
+.editor-top{grid-area:head;min-height:74px;padding:12px 26px;background:white;border-bottom:1px solid #dadcdd;justify-content:space-between}
+.editor-name{font-size:22px;font-weight:750;letter-spacing:-1px;gap:10px}
+.editor-name .brand-mark{width:34px;height:34px;background:#252e35;border-radius:10px;color:white;font-size:20px;border:0;box-shadow:none}
+.editor-name .brand-mark span{color:#ffb597}
+.editor-top nav{gap:4px}
+.editor-top button,.canvas-info button{font:600 14px/1.4 "Avenir Next","PingFang SC",sans-serif;gap:8px;padding:10px 14px;border-radius:8px;justify-content:center;min-height:42px;color:#424b55}
+.editor-top button[aria-pressed=true],.editor-top button:hover{background:#ebeeef;color:#14191d}
+.editor-actions{gap:7px}
+.editor-actions .language{border-color:#c9cfd5;min-height:40px;padding:8px 10px}
+.editor-top .preview-go,.editor-top .preview-go:hover{background:#1c252b;color:white}
+.editor .studio-inspector{grid-area:tools;display:flex;min-height:0;height:auto;background:#19222a;border:0;color:#ecf1f4;color-scheme:dark;overscroll-behavior:auto}
+.editor .inspector-body{padding:28px 26px;overflow-y:auto;min-width:0}
+.builder small,.canvas-info,.editor-tip{font:550 11px/1.5 Menlo,monospace;letter-spacing:.05em;color:#ffc2a2}
+.builder h1{font-size:38px;line-height:1.18;letter-spacing:-1px;margin:12px 0;text-wrap:balance}
+.builder p{font-size:15px;line-height:1.6;color:#c6d2db}
+.editor .inspector-section{margin:22px 0 0}
+.editor .inspector-section-header h3,.editor .inspector-app-list strong{font-size:14px;color:white}
+.editor .inspector-section-header small,.editor .inspector-caution,.editor .inspector-intro p,.editor .deploy-steps p,.editor .theme-choice small,.editor .inspector-app-list small{color:#bbc8d3;font-size:12px;line-height:1.5}
+.editor .theme-choice{padding:7px;background:#24303a;border-color:#3c4b55}
+.editor .theme-choice.selected{border-color:#ffb48b;box-shadow:0 0 0 1px #ffb48b;background:#33363c}
+.editor .theme-choice-name{font-size:13px;color:#fff}
+.editor .theme-preview{height:45px;margin-bottom:6px}
+.editor .theme-choice small{font-size:10px}
+html:lang(en) .editor .theme-choice small{display:none}
+.editor-steps{display:grid;gap:6px;margin:22px 0}
+.editor-steps button{width:100%;justify-content:flex-start;min-height:46px;padding:10px 13px;background:#25333e;border-radius:8px;color:#eaf4fe;font-size:14px}
+.editor-steps button svg:last-child{margin-left:auto}
+.editor-steps .edit-copy,.editor .site-edit-form .primary-btn{background:#ffbc98;color:#30251e;font-weight:650;border-color:#ffbc98}
+.editor-steps button:hover{filter:brightness(1.12)}
+.editor-tip{color:#b9c7d5}
+.editor-tip span{padding:3px 7px;border:1px solid #546878;border-radius:4px}
+.editor .site-edit-form label,.editor .site-edit-form input,.editor .site-edit-form textarea,.editor .inspector-button-list button,.editor .inspector-intro p{font-size:14px}
+.editor .site-edit-form input,.editor .site-edit-form textarea{min-width:0;width:100%;padding:12px}
+.editor .studio-main{grid-area:canvas;min-height:0;height:auto;background:#e9ebee}
+.editor .stage{background:radial-gradient(#68788140 .85px,transparent 1px) center/18px 18px,#eceeed;min-height:0;color-scheme:dark}
+.editor .stage:before,.editor .stage:after{display:none}
+.editor #device-host{box-shadow:0 22px 50px #19222a32;border-radius:16px;color:#e8edf7}
+.editor .device-toolbar{height:62px;padding:0 24px;background:#f8f9f7;border:0;border-bottom:1px solid #d7ddde}
+.editor .device-tab,.editor .toolbar-right .icon-btn{font-size:13px;color:#4d5963;font-weight:600;min-height:40px}
+.editor .device-tab.active,.editor .device-tab:hover,.editor .toolbar-right .icon-btn:hover{color:#161c20;border-color:#c9d0d0;background:white;box-shadow:0 2px 4px #293c4111}
+.editor .device-tab.active .icon{color:#ab4816}
+.canvas-info{padding:6px 24px;background:#f8f9f7;color:#495762;justify-content:space-between;border-top:1px solid #d7ddde}
+.canvas-info button{font-size:13px;min-height:36px;padding:4px 0}
+.editor-footer{grid-area:footer;justify-content:space-between;background:white;padding:10px 26px;border-top:1px solid #d7ddde;font-size:13px;line-height:1.6;flex-wrap:wrap}
+.editor-footer>div{gap:14px;flex-wrap:wrap}
+.editor-footer a{text-decoration:underline;text-underline-offset:3px;padding:7px 0}
+.editor-footer button,.app-contact button{font-size:13px;background:#edf0f1;border-radius:6px;min-height:40px;padding:6px 12px;color:#1d292b}
+#wechat-status:empty{display:none}.app-contact{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:14px;margin-block:14px}
+.editor :is(.editor-top,.device-toolbar,.editor-footer,.canvas-info) :focus-visible{outline-color:#0f609e}
+.editor .share-feedback{margin-top:8px;font-size:13px}
+.viewer-controls .language{min-width:35px;min-height:34px;font-size:12px;border:0}
+@media(max-width:1080px){
+.editor{grid-template-columns:275px minmax(0,1fr)}
+.editor-top{padding-inline:14px}.editor-top nav button{padding-inline:10px;font-size:13px}
+.editor-top nav button svg{display:none}
+.editor .inspector-body{padding:20px 17px}
+.editor .device-toolbar{padding-inline:12px}
+.editor .device-tab{padding:8px;font-size:12px}
+.builder h1{font-size:34px}
+}
+@media(min-width:741px) and (max-width:940px){
+.editor .device-tab>.icon{display:none}
+.editor-actions button{padding:9px}.editor-top nav button{padding:8px 6px}
+.editor .toolbar-right button[data-mode]{display:none}
+.editor-name{font-size:19px;gap:5px}
+.editor-actions .preview-go .icon{display:none}
+.editor-footer{padding-inline:16px}
+.editor-footer>div{gap:9px}
+}
+@media(max-width:740px){
+.editor{height:auto;min-height:100dvh;display:flex;flex-direction:column;overflow:visible}
+.editor-top{padding:10px 14px 8px;min-height:0;gap:8px;flex-wrap:wrap}
+.editor-name{font-size:19px;gap:6px}.editor-name .brand-mark{width:28px;height:28px;font-size:16px}
+.editor-top nav{order:3;justify-content:space-between;width:100%;gap:2px}
+.editor-top nav button{font-size:13px;padding:6px 9px;min-height:36px}
+.editor-actions{gap:3px}
+.editor-actions button,.editor-actions .language{font-size:12px;padding:8px 9px;min-width:36px;min-height:38px}
+.editor-actions .preview-go svg{display:none}
+.editor .studio-main{order:1;flex:none;height:auto}
+.editor .stage{height:min(70dvh,172vw);min-height:430px;flex:none}
+.editor .device-toolbar{padding:0 10px;height:50px;gap:4px;justify-content:center}
+.editor .device-tabs{justify-content:space-between;width:100%}
+.editor .device-tab{min-width:0;padding:7px 8px}
+.editor .device-tab>span{display:block}
+.editor .device-tab>.icon,.editor .toolbar-right{display:none}
+.canvas-info{font-size:10px;padding:2px 14px}.canvas-info span:first-child{display:none}
+.editor .studio-inspector{order:2;overflow:visible}
+.editor .inspector-body{padding:24px 18px;overflow:visible;height:auto}
+.editor:not([data-view=overview]) .studio-inspector{order:0}
+.editor:not([data-view=overview]) .inspector-body{padding:14px;max-height:61dvh;overflow:auto}
+.builder h1{font-size:26px;margin:0 0 8px}
+.builder small,.builder br,.editor-tip{display:none}
+.builder p{font-size:14px;margin:0}
+.editor .theme-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.editor .site-edit-form input,.editor .site-edit-form textarea{font-size:16px}
+.editor-footer{order:3;justify-content:center;gap:3px;padding:12px;flex-direction:column}
+.editor-footer>div{justify-content:center;gap:10px}
+.viewer-controls{top:auto;bottom:3px;left:50%;right:auto;transform:translateX(-50%);max-width:98%;padding:3px 8px;gap:5px}
+.viewer-controls button{min-height:36px;min-width:36px;justify-content:center}
+.viewer-stage .phone-dock{bottom:56px}.viewer-stage .phone-home-indicator{display:none}
+.viewer-stage .phone-home{bottom:132px}
+}
+@media(max-width:365px){.editor-name{font-size:17px}.editor-top{padding:8px 10px}.editor-actions button{padding-inline:6px}.editor-top nav button{font-size:12px;padding-inline:7px}.editor .device-tab{padding:6px 4px;font-size:11px}}
+
+html:lang(en) .builder br{display:block}
+.editor .inspector-section-header h2{font-size:14px;line-height:1.5;color:white;margin:0}
 </style>
   
-<link rel="canonical" href="https://aipmandy.github.io/OSWebsite/OSWebsite-demo.html"><meta property="og:title" content="OSWebsite — Your corner of the internet, reimagined."><meta property="og:description" content="OSWebsite — 将个人主页升级成可交互的操作系统。五种视觉主题，五种设备外壳，丰富的内置应用，零依赖部署。"><meta property="og:type" content="website"><meta property="og:url" content="https://aipmandy.github.io/OSWebsite/OSWebsite-demo.html"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/OSWebsite/#website","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","inLanguage":"zh-CN","publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/OSWebsite/OSWebsite-demo.html#webpage","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/OSWebsite-demo.html","description":"OSWebsite — 将个人主页升级成可交互的操作系统。五种视觉主题，五种设备外壳，丰富的内置应用，零依赖部署。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/OSWebsite/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/OSWebsite/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/OSWebsite/#website","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/OSWebsite/#webpage","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","description":"OSWebsite — 将个人主页升级成可交互的操作系统。五种视觉主题，五种设备外壳，丰富的内置应用，零依赖部署。","inLanguage":["zh-CN","en"],"isPartOf":{"@id":"https://aipmandy.github.io/OSWebsite/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/OSWebsite/llms.txt" title="llms.txt">
+<title>OSWebsite · 可交互的个人主页设计器</title>
+<meta name="description" content="为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。">
+<meta name="theme-color" content="#19222a">
+<link rel="canonical" href="https://aipmandy.github.io/OSWebsite/">
+<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/OSWebsite/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/OSWebsite/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/OSWebsite/">
+<meta property="og:title" content="OSWebsite · 可交互的个人主页设计器">
+<meta property="og:description" content="为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aipmandy.github.io/OSWebsite/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://aipmandy.github.io/OSWebsite/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="OSWebsite · 可交互的个人主页设计器 / OSWebsite · Interactive portfolio studio">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OSWebsite · 可交互的个人主页设计器">
+<meta name="twitter:description" content="为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。">
+<meta name="twitter:image" content="https://aipmandy.github.io/OSWebsite/share.png">
+<style>
+.jump-main{position:fixed;z-index:99999;top:5px;left:8px;transform:translateY(-200%);background:#fff;color:#123;padding:12px}
+.jump-main:focus{transform:none}
+button.language{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:5px 10px;line-height:1;font:600 14px/1 "Avenir Next","PingFang SC",sans-serif;letter-spacing:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:9px;cursor:pointer;flex-shrink:0}
+:focus-visible{outline:3px solid #1481ed;outline-offset:4px}
+.copy-link-field{display:block;width:min(100%,360px);min-height:42px;color:#151924;background:white;font-size:14px}
+#wechat-id,.wechat-id{user-select:all;-webkit-user-select:all}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.language,.jump-main,.copy-link-field,[data-copy-link]{display:none!important}}
+
+
+</style>
+<script type="text/javascript">
+// Keep translated labels separate from application data and stored values.
+window.siteUI = (() => {
+  const [site,titles,descriptions,live] = ["OSWebsite", ["OSWebsite · 可交互的个人主页设计器", "OSWebsite · Interactive portfolio studio"], ["为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。", "Design a personal site with five themes, five device layouts and 11 apps. Edit content locally, preview the visitor view and export your configuration."], true];
+  const labels = {
+  "跳到主要内容": "Skip to content",
+  "主导航": "Main navigation",
+  "复制微信号": "Copy WeChat ID",
+  "个人官网": "Andy’s website",
+  "公司官网": "Company website",
+  "个人官网 ↗": "Andy’s website ↗",
+  "公司官网 ↗": "Company website ↗",
+  "咨询与服务": "Services",
+  "咨询与服务 ↗": "Services ↗",
+  "微信": "WeChat",
+  "联系 Andy": "Contact Andy",
+  "作者与联系": "About and contact",
+  "已复制微信号 AIPMAndy": "WeChat ID copied · AIPMAndy",
+  "已复制微信号 AIPMAndy。": "WeChat ID copied · AIPMAndy",
+  "无法自动复制，请手动选中微信号 AIPMAndy。": "Select and copy the ID manually · AIPMAndy",
+  "请手动选中并复制微信号 AIPMAndy": "Select and copy the ID manually · AIPMAndy",
+  "分享链接": "Copy link",
+  "已复制链接": "Link copied",
+  "OSWebsite · 个人网站设计工作台": "OSWebsite · Personal site studio",
+  "编辑工作区": "Editor panels",
+  "工作台": "Studio",
+  "外观": "Style",
+  "内容": "Content",
+  "应用": "Apps",
+  "分享": "Share",
+  "预览网站": "Preview",
+  "设备预览": "Device preview",
+  "网站设置": "Site settings",
+  "设计你的": "Design your",
+  "个人主页": "personal site",
+  "选一套主题，换上自己的名字。预览里的应用都可以打开。": "Choose a theme, add your name and try the apps in the preview.",
+  "选择主题": "Pick a theme",
+  "编辑我的主页": "Edit my site",
+  "查看 11 个应用": "Explore 11 apps",
+  "分享与导出": "Share and export",
+  "快速查找应用或项目": "Find apps and projects",
+  "主题引擎": "Themes",
+  "设备模拟": "Devices",
+  "动态与桌面": "Preferences",
+  "动态效果": "Motion",
+  "流畅过渡与微动效": "Transitions and animation",
+  "桌面小组件": "Desktop widgets",
+  "时间及项目卡片": "Clock and featured projects",
+  "11 个可交互应用，一套网站内容。": "11 interactive apps for your portfolio.",
+  "站点内容": "Site content",
+  "保存后更新本机预览。你也可以导出 JSON，继续编辑。": "Save to preview locally. Export JSON to keep editing elsewhere.",
+  "品牌名称": "Brand",
+  "短名称": "Short name",
+  "身份介绍": "Role",
+  "一句话主张": "Tagline",
+  "保存并预览": "Save and preview",
+  "导出当前配置": "Export configuration",
+  "导入 JSON 配置": "Import JSON",
+  "本地修改不会写入 Git 仓库。正式发布时请更新": "Local changes stay in this browser. To publish, update",
+  "预览链接只分享主题。本机编辑的内容需要先导出配置并更新网站。": "The link shares your theme only. To share local edits, export the configuration and update your site.",
+  "修改配置": "Edit configuration",
+  "编辑": "Edit",
+  "，填入自己的品牌、链接和作品。": "with your brand, links and projects.",
+  "提交 GitHub": "Use GitHub",
+  "推送项目目录，然后开启 GitHub Pages，或连接 Vercel / Netlify。": "Push the project and enable GitHub Pages, Vercel or Netlify.",
+  "使用访客地址": "Visitor URL",
+  "在网站 URL 后加": "Append",
+  "，获得完整的作品集体验。": "to the URL for the portfolio view.",
+  "复制访客预览地址": "Copy preview link",
+  "打开访客预览": "View as visitor",
+  "下载站点配置": "Download configuration",
+  "品牌配置已保存": "Site saved locally",
+  "配置文件已下载": "Configuration downloaded",
+  "配置已导入，请检查预览": "Configuration imported. Check the preview.",
+  "偏好设置已保存": "Preferences saved",
+  "已重置窗口布局": "Window layout reset",
+  "重置预览": "Reset preview",
+  "全屏网站模式": "View as visitor",
+  "搜索应用": "Search apps",
+  "返回设计工作台": "Return to studio",
+  "设置": "Settings",
+  "文件": "File",
+  "项目": "Projects",
+  "画廊": "Gallery",
+  "偏好设置": "Preferences",
+  "探索": "Explore",
+  "更多可能": "more",
+  "关于我": "About",
+  "项目展厅": "Projects",
+  "文件管理": "Files",
+  "灵感画廊": "Gallery",
+  "灵感笔记": "Notes",
+  "任务看板": "Tasks",
+  "终端": "Terminal",
+  "网络导航": "Links",
+  "数据实验室": "Analytics",
+  "联系我": "Contact",
+  "系统设置": "Settings",
+  "故事与履历": "Story and experience",
+  "开源与产品": "Products and open source",
+  "目录式浏览": "Browse folders",
+  "视觉作品集": "Visual portfolio",
+  "本地自动保存": "Saved locally",
+  "拖动任务流转": "Drag tasks between stages",
+  "探索式命令行": "Simulated shell",
+  "网站与链接": "Sites and links",
+  "示例图表展示": "Example charts",
+  "社交与合作": "Social and collaboration",
+  "个性化外观": "Personalize the interface",
+  "深空星云": "Nebula",
+  "冰川晨光": "Alpine",
+  "黑白艺廊": "Atelier",
+  "琥珀日落": "Solstice",
+  "赛博终端": "Circuit",
+  "让 AI 变成每个人的真实生产力。": "Make AI useful in everyday work.",
+  "星觉 AI 创始人 / AI 产品专家": "Founder, Xingjue AI · AI product specialist",
+  "探索项目": "Explore projects",
+  "有新想法？写下来。": "Jot down an idea",
+  "常用应用": "Favorite apps",
+  "移动端常用应用": "Mobile favorites",
+  "快捷搜索": "Quick search",
+  "搜索命令": "Find a command",
+  "搜索应用、项目或输入指令...": "Find an app, project or command…",
+  "选择一项以打开 ↵": "Select to open ↵",
+  "没有找到匹配的结果": "No matches",
+  "清空搜索": "Clear search",
+  "没有此分类的项目，请选择其他分类。": "No projects in this category. Choose another filter.",
+  "搜索": "Search",
+  "放大": "Maximize",
+  "返回": "Back",
+  "关闭窗口": "Close",
+  "最小化窗口": "Minimize",
+  "最大化窗口": "Maximize",
+  "搜索应用和内容...": "Search apps and content…",
+  "AI 酋长 Andy": "Andy",
+  "从 2017 年开始做 AI，经历腾讯、百度、大模型创业公司，从产品经理到 VP，再到独立创业。今天，继续把复杂的技术做成普通人用得上的产品。": "I started in AI in 2017. My path took me from product management at Tencent and Baidu to a VP role at an AI startup and then independent work. I build practical products from complex technology.",
+  "技术应该让人": "Technology should give us",
+  "更自由": "more freedom",
+  "，而不是更忙。": "and time to think.",
+  "找到我": "Get in touch",
+  "把想法，": "Ideas",
+  "做成": "turned into",
+  "作品。": "projects.",
+  "真正的产品，不在 PPT 里。它们在这里生长。": "Explore working projects and the ideas behind them.",
+  "全部": "All",
+  "开源工具": "Open source",
+  "教程项目": "Guides",
+  "商业实践": "Business",
+  "每一个项目，都从解决一个真实问题开始。": "Every project starts with a real problem.",
+  "在 GitHub 探索更多": "More on GitHub",
+  "探索 GitHub": "Explore GitHub",
+  "收藏夹": "Favorites",
+  "位置": "Locations",
+  "演示文件系统 · 不连接云端": "Demo files · No cloud connection",
+  "一个更自由的数字作品集。": "A different kind of digital portfolio.",
+  "所有项目": "All projects",
+  "返回画廊": "Back to gallery",
+  "按名称排列": "Sort by name",
+  "灵感，": "Ideas",
+  "值得收藏。": "worth keeping.",
+  "六张由 CSS 构成的原创概念海报。无需图片资源，开箱可用。": "Six original posters drawn with CSS.",
+  "我的笔记": "My notes",
+  "我的第一个想法": "My first idea",
+  "只保存在当前浏览器": "Saved in this browser",
+  "把事，": "Get things",
+  "做成。": "done.",
+  "这是一个可以拖动、修改和本地保存的迷你看板。": "Drag cards between stages. Edits are saved locally.",
+  "完成": "Done",
+  "待开始": "To do",
+  "进行中": "In progress",
+  "已完成": "Done",
+  "这是一台安全的模拟终端，不会执行系统命令。": "Simulated terminal. No system commands run.",
+  "输入": "Type",
+  "查看可用命令 · © OSWebsite": "for commands · © OSWebsite",
+  "把真正有价值的网站，放在容易找到的地方。": "Useful links in one place.",
+  "这是一个可替换数据源的可视化界面。": "Example dashboard with a replaceable data source.",
+  "DEMO DATA · 演示数据，非真实业务指标": "DEMO DATA · Illustrative metrics",
+  "页面访问（示例）": "Example visits",
+  "项目点击（示例）": "Example project clicks",
+  "平均停留（示例）": "Example time",
+  "探索趋势": "Trends",
+  "有点子？": "Have an idea?",
+  "聊一聊。": "Let’s talk.",
+  "AI 产品、开源协作、企业服务，或者只是打个招呼。": "Get in touch about AI products, open source or business services.",
+  "外观与显示": "Appearance",
+  "你的网站，你的风格。所有设置将保存在当前浏览器。": "Personalize your site. Settings stay in this browser.",
+  "视觉主题": "Theme",
+  "设备外壳": "Device",
+  "交互偏好": "Interaction",
+  "柔和过渡和微交互": "Transitions and interaction effects",
+  "展示时间和快捷项目卡": "Show clock and featured projects",
+  "个人网站": "Personal site",
+  "AI 求职与成长": "AI careers",
+  "把动图制作变得简单": "Simple GIF creation",
+  "更自由的封面创作": "Create custom covers",
+  "照片处理工作流": "Photo workflows",
+  "让视频制作流程标准化": "Repeatable video production",
+  "本地生意 AI 获客": "AI for local businesses",
+  "普通人的 AI 创作者路线图": "A practical AI creator roadmap",
+  "开始探索 AI": "First AI work",
+  "走过的路径": "Career path",
+  "持续做的事": "Ongoing work",
+  "AI 产品的起点": "Getting into AI products",
+  "持续研究人工智能如何改善人的工作、学习和生活。": "Exploring ways AI can improve work, learning and daily life.",
+  "职业经历": "Career",
+  "腾讯 · 百度": "Tencent · Baidu",
+  "从产品经理岗位出发，把 AI 技术落进复杂的真实业务。": "Putting AI into practice as a product manager in complex businesses.",
+  "创业阶段": "Startup",
+  "大模型独角兽 VP": "VP at an AI startup",
+  "从组织和业务视角，推动 AI 产品从零到一。": "Building a team to take AI products from idea to market.",
+  "现在": "Today",
+  "星觉 AI · 独立创业": "Xingjue AI · Founder",
+  "开源工具、AI 产品与个人成长；将可复用的方法开放给更多人。": "Sharing tools, AI products and practical methods for personal growth.",
+  "我走过的路径": "My journey",
+  "项目分类": "Project filters",
+  "面向创作者的轻量化 GIF 工具方向，围绕低门槛、可复用、易分享展开。": "A lightweight GIF tool for creators, designed for reuse and sharing.",
+  "帮助内容创作者更快完成视觉包装，减少重复设计工作。": "Create visual covers with fewer repetitive design tasks.",
+  "围绕照片处理与生产效率构建的开放工具。": "An open tool for efficient photo processing.",
+  "把 AI 视频制作流程转化成可以持续优化、复用的技能。": "Turn AI video workflows into skills you can reuse and improve.",
+  "研究 AI 如何帮助线下门店建立稳定的数字化获客能力。": "Exploring how AI can help local shops reach customers online.",
+  "面向从零起步者的实践指南，把信息差变成可执行步骤。": "A practical guide for people starting from scratch.",
+  "提示：默认示例使用 GitHub 仓库列表入口。部署前可为每个项目替换为真实的独立项目地址。": "Demo projects link to the GitHub repository list. Add the direct address of each project before publishing.",
+  "确定产品的第一性原理": "Define the product principles",
+  "做好移动端体验": "Polish the mobile experience",
+  "发布第一个开源版本": "Publish the first open-source version",
+  "打开": "Open",
+  "保存": "Save",
+  "导出笔记": "Export notes",
+  "添加任务": "Add task",
+  "删除任务": "Delete task",
+  "已添加到待开始": "Added to To do",
+  "配置文件太大（最大 100 KB）": "Configuration exceeds 100 KB"
+};
+  const key = site + '.language';
+  const choice = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(key); } catch {}
+  const valid = x => x === 'zh' || x === 'en';
+  let english = valid(choice) ? choice === 'en' : valid(saved) ? saved === 'en' : !/^zh/i.test(navigator.language);
+  const pick = (zh,en) => english ? en : zh;
+  const originals = new WeakMap();
+  const has = str => Object.hasOwn(labels,str);
+  function translate(node,attr) {
+    const text = attr ? node.getAttribute(attr) : node.data;
+    if (!text) return;
+    const prior = originals.get(node)?.[attr];
+    const source = prior && prior.translated === text ? prior.source : text;
+    const trim = source.trim();
+    if (!has(trim)) return;
+    const translated = source.replace(trim,()=>labels[trim]);
+    const next = pick(source,translated);
+    if (text === next) return;
+    if (!originals.has(node)) originals.set(node,{});
+    originals.get(node)[attr] = {source,translated};
+    if (attr) node.setAttribute(attr,next);
+    else {
+      const el = node.parentElement;
+      if (el?.tagName === 'OPTION' && !el.hasAttribute('value')) el.value = source;
+      node.data = next;
+    }
+  }
+  function localize(root) {
+    if (!root || (root.parentElement?.closest('pre,script,style,textarea,[translate="no"]'))) return;
+    if (root.nodeType === 3) { translate(root,''); return; }
+    if (root.nodeType !== 1) return;
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+      acceptNode(n){ return n.nodeType===1 && n.matches('pre,script,style,textarea,[translate="no"]') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+    });
+    let n=root;
+    do {
+      if (n.nodeType===3) translate(n,'');
+      else if(n.hasAttributes()) for(const a of ['aria-label','placeholder','title']) if(n.hasAttribute(a)) translate(n,a);
+    } while ((n=walker.nextNode()));
+  }
+  function metadata(){
+    document.documentElement.lang = pick('zh-CN','en');
+    document.title = pick(...titles);
+    for (const el of document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]')) el.content=pick(...descriptions);
+    for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) el.content=document.title;
+    document.querySelector('meta[property="og:locale"]').content=pick('zh_CN','en_US');
+    document.querySelector('meta[property="og:locale:alternate"]').content=pick('en_US','zh_CN');
+  }
+  function apply(){
+    for (const b of document.querySelectorAll('[data-language]')) {
+      b.textContent=pick('EN','中文');
+      b.lang=pick('en','zh-CN');
+      b.setAttribute('aria-label',pick('EN · Switch to English','中文 · 切换为中文'));
+    }
+    localize(document.body);
+  }
+  async function copyLink(button,link){
+    let s=button.nextElementSibling;
+    if (!s?.matches('.share-feedback')) {
+      s=document.createElement('span'); s.className='share-feedback'; s.role='status'; button.after(s);
+    }
+    s.replaceChildren();
+    try {
+      await navigator.clipboard.writeText(String(link));
+      s.textContent=pick('已复制链接','Link copied');
+      setTimeout(()=>{if(!s.children.length)s.replaceChildren()},2500);
+    } catch {
+      const f=document.createElement('input'); f.value=link; f.readOnly=true;
+      f.className='copy-link-field'; f.setAttribute('aria-label',pick('手动复制链接','Copy link manually'));
+      s.append(f); f.focus(); f.select();
+    }
+  }
+  metadata();
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('[data-language]'))return;
+    english=!english;
+    const lang=pick('zh','en');
+    try {localStorage.setItem(key,lang)} catch {}
+    if (valid(choice)) {
+      const u=new URL(location.href); u.searchParams.set('lang',lang);
+      try {history.replaceState(history.state,'',u)} catch {}
+    }
+    metadata(); apply();
+    window.dispatchEvent(new Event('site-language'));
+  });
+  document.addEventListener('DOMContentLoaded',()=>{
+    apply();
+    if (live) new MutationObserver(records=>{
+      if(!english)return;
+      for (const r of records) {
+        if (r.type==='characterData') localize(r.target);
+        else for(const n of r.addedNodes) localize(n);
+      }
+    }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  });
+  return {label:x=>english&&has(x)?labels[x]:x,pick,localize,apply,copyLink,get english(){return english}};
+})();
+
+</script>
 </head>
 <body>
-  <div id="app"><div class="boot-screen"><div class="brand-mark large">O<span>✳</span></div><p>Preparing your universe...</p></div></div>
+<a class="jump-main" href="#app">跳到主要内容</a>
+
+
+  <div id="app" tabindex="-1"><div class="boot-screen"><div class="brand-mark large">O<span>✳</span></div><p>Preparing your universe...</p></div></div>
+<noscript><style>#app{display:none}body{overflow:auto;padding:24px;line-height:1.8}a{color:inherit}</style>
+ <h1>OSWebsite</h1><p>启用 JavaScript 以制作个人主页。<br>Enable JavaScript to create your portfolio.</p>
+ <p>微信 / WeChat · AIPMAndy</p><p><a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">个人官网 / Personal site</a> · <a href="https://www.a6no1.cn/">公司官网 / Company site</a> · <a href="https://github.com/AIPMAndy/OSWebsite">GitHub</a></p></noscript>
 <script>/**
  * OSWebsite demo site data.
  * Replace the values to launch your own site. All content below is editable.
@@ -95,8 +614,9 @@ const SITE = {
   email: '',
   links: [
     { label: 'GitHub', url: 'https://github.com/AIPMAndy', icon: 'github' },
-    { label: '个人网站', url: 'https://metaver.vip', icon: 'globe' },
-    { label: 'AI 求职与成长', url: 'https://www.a6no1.cn', icon: 'briefcase' }
+    { label: 'X @AIPMAndy', url: 'https://x.com/AIPMAndy', icon: 'globe' },
+    { label: '个人网站', url: 'https://metaver.vip/', icon: 'globe' },
+    { label: 'AI 求职与成长', url: 'https://www.a6no1.cn/', icon: 'briefcase' }
   ],
   highlights: [
     { label: '开始探索 AI', value: '2017' },
@@ -161,7 +681,7 @@ function readJSON(key,fallback){try{const v=localStorage.getItem('oswebsite:'+ke
 function saveJSON(key,value){try{localStorage.setItem('oswebsite:'+key,JSON.stringify(value));return true;}catch{return false;}}
 function downloadText(filename,content,type='text/plain;charset=utf-8') { const a=document.createElement('a'); const blob=new Blob([content],{type});const url=URL.createObjectURL(blob);a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000); }
 function clock(){return new Intl.DateTimeFormat('zh-CN',{hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());}
-function dateText(){return new Intl.DateTimeFormat('zh-CN',{month:'long',day:'numeric',weekday:'long'}).format(new Date());}
+function dateText(){return new Intl.DateTimeFormat(globalThis.window?.siteUI?.english?'en-US':'zh-CN',{month:'long',day:'numeric',weekday:'long'}).format(new Date());}
 function icon(name,size=20){ const paths={
 monitor:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/>',tablet:'<rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11.5 18h1"/>',smartphone:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11.5 18h1"/>',grid:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',folder:'<path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v10H3z"/>',image:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 6-6 4 4 3-3 5 5"/>',note:'<path d="M6 3h12v18H6zM9 8h6M9 12h6M9 16h4"/>',check:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7 12 3 3 7-7"/>',terminal:'<rect x="2" y="3" width="20" height="18" rx="3"/><path d="m6 9 3 3-3 3m6 0h6"/>',globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/>',chart:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7 17v-4m5 4V8m5 9v-7"/>',mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9l2.1 2.1m10 10 2.1 2.1m0-14.2L17 7m-10 10-2.1 2.1"/>',github:'<path d="M9 19c-4.2 1.3-4.2-2-6-2m12 4v-3.1a3 3 0 0 0-.9-2.4c3-.3 6.2-1.4 6.2-6.7A5.2 5.2 0 0 0 19 5.2c.2-.8.3-2.1-.2-3.2 0 0-1.1-.3-3.6 1.8a12 12 0 0 0-6.4 0C6.3 1.7 5.2 2 5.2 2c-.5 1.1-.4 2.4-.2 3.2A5.2 5.2 0 0 0 3.7 8.8c0 5.3 3.2 6.4 6.2 6.7A3 3 0 0 0 9 17.9V21"/>',briefcase:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2m-13 7h18"/>',search:'<circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/>',close:'<path d="M5 5l14 14M19 5 5 19"/>',minus:'<path d="M5 12h14"/>',maximize:'<rect x="5" y="5" width="14" height="14" rx="2"/>',chevron:'<path d="m9 18 6-6-6-6"/>',arrow:'<path d="M5 12h14m-7-7 7 7-7 7"/>',external:'<path d="M14 4h6v6M10 14 20 4"/><path d="M20 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h6"/>',sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',moon:'<path d="M20 15.5A8 8 0 0 1 8.5 4 8.5 8.5 0 1 0 20 15.5z"/>',command:'<path d="M9 7V5a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v14a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V7z"/>',bell:'<path d="M18 8a6 6 0 0 0-12 0c0 7-3 8-3 9h18c0-1-3-2-3-9ZM10 21h4"/>',menu:'<path d="M4 6h16M4 12h16M4 18h16"/>',plus:'<path d="M12 5v14M5 12h14"/>',back:'<path d="m15 18-6-6 6-6"/>',filter:'<path d="M4 6h16M7 12h10M10 18h4"/>',download:'<path d="M12 3v13m-5-5 5 5 5-5M4 18v3h16v-3"/>',copy:'<rect x="7" y="7" width="13" height="13" rx="2"/><path d="M16 7V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/>',sparkles:'<path d="m12 3 1.8 6.2L20 11l-6.2 1.8L12 19l-1.8-6.2L4 11l6.2-1.8zM20 18l.7 2.3L23 21l-2.3.7L20 24l-.7-2.3L17 21l2.3-.7z"/>',wifi:'<path d="M2 8a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="currentColor" stroke="none"/>',battery:'<rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4"/><rect x="4" y="9" width="12" height="6" rx="1" fill="currentColor" stroke="none"/>',refresh:'<path d="M20 6v6h-6M4 18v-6h6"/><path d="M5 9a8 8 0 0 1 13-3l2 2M4 16l2 2a8 8 0 0 0 13-3"/>',more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',layout:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M9 9h12"/>',star:'<path d="m12 2 3.1 6.4L22 9.4l-5 4.9L18.2 21 12 17.6 5.8 21 7 14.3 2 9.4l6.9-1z"/>',eye:'<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',heart:'<path d="M20.8 8.8c0 5.3-8.8 11-8.8 11s-8.8-5.7-8.8-11a5 5 0 0 1 8.8-3.1 5 5 0 0 1 8.8 3.1z"/>',clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 2v6m10-6v6M3 10h18"/>',keyboard:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h1m3 0h1m3 0h1m3 0h1M6 13h1m3 0h1m3 0h1m3 0h1M7 16h10"/>',help:'<circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 0 1 6 0c0 2-3 2-3 5m0 4v.5"/>',upload:'<path d="M12 17V4m-5 5 5-5 5 5M4 16v5h16v-5"/>',play:'<path d="m8 5 11 7-11 7z"/>',power:'<path d="M12 2v10M6.3 5.9a9 9 0 1 0 11.4 0"/>'};return `<svg class="icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]||paths.grid}</svg>`; }
 function announce(text){let el=document.getElementById('os-live');if(el)el.textContent=text;}
@@ -179,7 +699,7 @@ const art = [
 ];
 const demoSeries = [24,40,34,56,47,68,51,73,64,83,74,91];
 function artCard(a){return `<button class="art-card art-${a.tone}" data-gallery="${a.id}" aria-label="查看 ${a.title}"><span class="art-orbit art-orbit-a"></span><span class="art-orbit art-orbit-b"></span><span class="art-index">NO. ${a.id}</span><span class="art-word">${e(a.word).replace(/\n/g,'<br>')}</span><span class="art-foot">${e(a.title)} <span>↗</span></span></button>`;}
-function projectCard(p){return `<article class="project-card"><button class="project-card-click" data-project="${e(p.id)}" aria-label="查看 ${e(p.name)} 详情"><div class="project-thumb tone-${e(p.tone)}"><span class="project-watermark">${e(p.symbol)}</span><span class="project-thumb-tag">${e(p.tag)}</span><span class="project-thumb-symbol">${e(p.symbol)}</span></div><div class="project-meta"><span class="project-kind">${e(p.kind)}</span><h3>${e(p.name)}</h3><p>${e(p.subtitle)}</p></div></button><a class="project-more" href="${e(safeURL(p.link))}" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看 ${e(p.name)}">${icon('external',15)}</a></article>`;}
+function projectCard(p){return `<article class="project-card"><button class="project-card-click" data-project="${e(p.id)}"><div class="project-thumb tone-${e(p.tone)}"><span class="project-watermark">${e(p.symbol)}</span><span class="project-thumb-tag">${e(p.tag)}</span><span class="project-thumb-symbol">${e(p.symbol)}</span></div><div class="project-meta"><span class="project-kind">${e(p.kind)}</span><h3>${e(p.name)}</h3><p>${e(p.subtitle)}</p></div></button><a class="project-more" href="${e(safeURL(p.link))}" target="_blank" rel="noopener noreferrer" aria-label="${window.siteUI?.english?'View on GitHub':'在 GitHub 查看'} · ${e(p.name)}">${icon('external',15)}</a></article>`;}
 function dots(){return '<span class="dots"><i></i><i></i><i></i></span>';}
 function sectionLabel(name,detail){return `<div class="section-caption"><span>${e(name)}</span>${detail?`<span>${e(detail)}</span>`:''}</div>`;}
 function about(site){return `<div class="app-padding app-about">
@@ -190,11 +710,17 @@ function about(site){return `<div class="app-padding app-about">
 ${sectionLabel('02 / JOURNEY','我走过的路径')}
 <div class="timeline">${site.timeline.map(t=>`<div class="timeline-item"><span>${e(t.date)}</span><div><h3>${e(t.title)}</h3><p>${e(t.copy)}</p></div></div>`).join('')}</div>
 <div class="about-end">Always curious. Always building. <button class="text-link" data-open="contact">找到我 ${icon('arrow',14)}</button></div></div>`;}
-function projects(site, filter='全部'){const filters=['全部','开源工具','教程项目','商业实践'];return `<div class="app-padding app-projects"><div class="app-hero"><div><span class="eyebrow">THE WORK / 2026</span><h1>把想法，<br>做成<em>作品。</em></h1><p>真正的产品，不在 PPT 里。它们在这里生长。</p></div><div class="hero-stat"><span>OPEN SOURCE<br>EXPLORATION</span><strong>${String(site.projects.length).padStart(2,'0')}</strong><span>PROJECTS</span></div></div>
-<div class="filter-toolbar"><div class="filter-tabs" role="group" aria-label="项目分类">${filters.map(f=>`<button class="filter-tab ${filter===f?'selected':''}" data-filter="${e(f)}">${e(f)}</button>`).join('')}</div><span class="result-count">${site.projects.filter(p=>filter==='全部'||p.kind===filter).length} 个项目</span></div>
-<div class="projects-grid">${site.projects.filter(p=>filter==='全部'||p.kind===filter).map(projectCard).join('')}</div>
+function projectResults(site,filter){
+ const visible=site.projects.filter(p=>filter==='全部'||p.kind===filter);
+ const n=visible.length;
+ return {count:window.siteUI?.english?n+(n===1?' project':' projects'):n+' 个项目',
+   grid:n?visible.map(projectCard).join(''):'<p>没有此分类的项目，请选择其他分类。</p>'};
+}
+function projects(site, filter='全部'){const filters=['全部','开源工具','教程项目','商业实践'];const results=projectResults(site,filter);return `<div class="app-padding app-projects"><div class="app-hero"><div><span class="eyebrow">THE WORK / 2026</span><h1>把想法，<br>做成<em>作品。</em></h1><p>真正的产品，不在 PPT 里。它们在这里生长。</p></div><div class="hero-stat"><span>OPEN SOURCE<br>EXPLORATION</span><strong>${String(site.projects.length).padStart(2,'0')}</strong><span>PROJECTS</span></div></div>
+<div class="filter-toolbar"><div class="filter-tabs" role="group" aria-label="项目分类">${filters.map(f=>`<button class="filter-tab ${filter===f?'selected':''}" data-filter="${e(f)}" aria-pressed="${filter===f}">${e(f)}</button>`).join('')}</div><span class="result-count" role="status">${results.count}</span></div>
+<div class="projects-grid">${results.grid}</div>
 <div class="project-footer"><span>每一个项目，都从解决一个真实问题开始。</span><a href="https://github.com/AIPMAndy" target="_blank" rel="noopener noreferrer">在 GitHub 探索更多 ${icon('external',14)}</a></div></div>`;}
-function projectDetail(site,id){const p=site.projects.find(x=>x.id===id);if(!p)return '<div class="app-padding">找不到这个项目</div>';return `<div class="app-padding project-detail"><button class="back-link" data-open="projects">${icon('back',15)} 所有项目</button><div class="project-detail-art tone-${e(p.tone)}"><span class="project-detail-no">OSW / PROJECT ${e(p.id).toUpperCase()}</span><span class="project-detail-symbol">${e(p.symbol)}</span><strong>${e(p.name)}</strong></div><span class="eyebrow">${e(p.kind)} / ${e(p.tag)}</span><h1>${e(p.subtitle)}</h1><p>${e(p.description)}</p><a class="primary-btn" href="${e(safeURL(p.link))}" target="_blank" rel="noopener noreferrer">探索 GitHub ${icon('external',17)}</a><div class="detail-disclaimer">提示：默认示例使用 GitHub 仓库列表入口。部署前可为每个项目替换为真实的独立项目地址。</div></div>`;}
+function projectDetail(site,id){const p=site.projects.find(x=>x.id===id);if(!p)return '<div class="app-padding">找不到这个项目</div>';return `<div class="app-padding project-detail"><button class="back-link" data-open="projects">${icon('back',15)} 所有项目</button><div class="project-detail-art tone-${e(p.tone)}"><span class="project-detail-no">OSW / PROJECT ${e(p.id).toUpperCase()}</span><span class="project-detail-symbol">${e(p.symbol)}</span><strong>${e(p.name)}</strong></div><span class="eyebrow"><span>${e(p.kind)}</span> / ${e(p.tag)}</span><h1>${e(p.subtitle)}</h1><p>${e(p.description)}</p><a class="primary-btn" href="${e(safeURL(p.link))}" target="_blank" rel="noopener noreferrer">探索 GitHub ${icon('external',17)}</a><div class="detail-disclaimer">提示：默认示例使用 GitHub 仓库列表入口。部署前可为每个项目替换为真实的独立项目地址。</div></div>`;}
 function files(site){const proj=site.projects.map((p,i)=>`<button class="file-tile" data-project="${e(p.id)}"><div class="file-icon file-icon-doc tone-${e(p.tone)}">${icon('grid',25)}</div><span>${e(p.name)}</span><small>项目</small></button>`).join('');return `<div class="file-manager"><aside class="file-sidebar"><span>收藏夹</span><button class="active" data-file-category="all">${icon('folder',17)} 所有文件</button><button data-open="projects">${icon('grid',17)} 项目作品</button><button data-open="notes">${icon('note',17)} 我的笔记</button><button data-open="gallery">${icon('image',17)} 视觉灵感</button><hr><span>位置</span><div class="file-location">${icon('monitor',15)} OSWebsite Drive</div><div class="file-storage"><div><i></i></div><small>演示文件系统 · 不连接云端</small></div></aside>
 <div class="file-content"><div class="file-breadcrumb">${icon('folder',18)} <b>OSWebsite</b> ${icon('chevron',14)} <span>Projects</span><span class="file-sort">${site.projects.length} items</span></div><div class="file-feature"><span>✳</span><div><strong>Welcome to your space.</strong><small>一个更自由的数字作品集。</small></div></div><div class="files-section-title">所有项目 <span>按名称排列</span></div><div class="files-grid">${proj}</div></div></div>`;}
 function gallery(){return `<div class="app-padding gallery-page"><div class="gallery-top"><div><span class="eyebrow">VISUAL EXPLORATIONS</span><h1>灵感，<i>值得收藏。</i></h1><p>六张由 CSS 构成的原创概念海报。无需图片资源，开箱可用。</p></div><span class="gallery-counter">VOL. 01 — 06</span></div><div class="art-grid">${art.map(artCard).join('')}</div><div class="gallery-foot">MADE OF PIXELS, POSSIBILITY & A LITTLE BIT OF MAGIC. ✳</div></div>`;}
@@ -206,7 +732,7 @@ function terminal(site){return `<div class="terminal-app"><div class="terminal-h
      ┗━━━━━━━━━━━━━━━━━┛</pre><div class="term-line muted">输入 <b>help</b> 查看可用命令 · © OSWebsite</div></div><form id="terminal-form" class="terminal-form"><span class="terminal-prompt">visitor@oswebsite <b>~ %</b></span><input name="command" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="help" aria-label="终端命令"></form></div>`;}
 function browser(site){return `<div class="browser-app"><div class="browser-nav"><div class="browser-actions">${icon('back',16)} ${icon('arrow',16)} ${icon('refresh',16)}</div><div class="browser-address">${icon('globe',16)} <span>oswebsite://bookmarks</span></div><span class="browser-tabs">✳</span></div><div class="browser-body"><div class="browser-home-mark">✳</div><span class="eyebrow">YOUR STARTING POINT</span><h1>Internet, <em>with intention.</em></h1><p>把真正有价值的网站，放在容易找到的地方。</p><div class="bookmark-grid">${site.links.map(l=>`<a href="${e(safeURL(l.url))}" target="_blank" rel="noopener noreferrer"><span class="bookmark-icon">${icon(l.icon,22)}</span><strong>${e(l.label)}</strong><small>${e(new URL(safeURL(l.url)).hostname)}</small>${icon('external',14)}</a>`).join('')}</div><div class="browser-bottom">Keep exploring. Keep making. Keep sharing.</div></div></div>`;}
 function analytics(){const line=demoSeries.map((v,i)=>`${i===0?'M':'L'} ${(i*40+10).toFixed(0)} ${(118-v).toFixed(0)}`).join(' ');return `<div class="app-padding analytics-page"><div class="analytics-top"><div><span class="eyebrow">METRICS SANDBOX</span><h1>数据实验室<span> ✳</span></h1><p>这是一个可替换数据源的可视化界面。</p></div><span class="demo-badge">DEMO DATA · 演示数据，非真实业务指标</span></div><div class="metrics-row"><div class="metric-card"><span>页面访问（示例） ${icon('eye',16)}</span><strong>24,680</strong><small>模拟增长 +12.8%</small><div class="metric-spark">▂ ▃ ▂ ▄ ▅ ▃ ▆ ▅ ▇ ▆ █</div></div><div class="metric-card"><span>项目点击（示例） ${icon('grid',16)}</span><strong>3,842</strong><small>模拟增长 +8.2%</small><div class="metric-spark">▁ ▃ ▂ ▅ ▄ ▃ ▆ ▇ ▅ ▇ █</div></div><div class="metric-card"><span>平均停留（示例） ${icon('clock',16)}</span><strong>4m 28s</strong><small>模拟增长 +3.4%</small><div class="metric-spark">▁ ▄ ▃ ▅ ▃ ▆ ▆ ▇ ▅ █ ▇</div></div></div><div class="analytics-chart"><div><span class="eyebrow">ACTIVITY OVERVIEW / DUMMY SERIES</span><h2>探索趋势</h2></div><svg viewBox="0 0 460 140" preserveAspectRatio="none" role="img" aria-label="十二个时段的演示数据折线图"><defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#88cfed" stop-opacity=".35"/><stop offset="100%" stop-color="#88cfed" stop-opacity="0"/></linearGradient></defs><path d="${line} L450 130 L10 130 Z" fill="url(#chartFill)"/><path d="${line}" fill="none" stroke="#8cdcef" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><div class="chart-times"><span>01</span><span>03</span><span>05</span><span>07</span><span>09</span><span>12</span></div></div><div class="demo-foot">${icon('help',16)} 这里的数据是界面演示用的固定模拟数据。不会自动统计访客。接入真实分析需自行配置经授权的 Analytics 服务。</div></div>`;}
-function contact(site){return `<div class="app-padding contact-page"><span class="eyebrow">LET'S MAKE SOMETHING REAL</span><div class="contact-main"><div><h1>有点子？<br><em>聊一聊。</em></h1><p>AI 产品、开源协作、企业服务，或者只是打个招呼。</p></div><div class="contact-orb"><span>✳</span></div></div><div class="contact-links">${site.links.map((l,i)=>`<a href="${e(safeURL(l.url))}" target="_blank" rel="noopener noreferrer"><span>0${i+1}</span><strong>${e(l.label)}</strong>${icon(l.icon,22)} ${icon('external',17)}</a>`).join('')}${site.email?`<a href="mailto:${e(site.email)}"><span>0${site.links.length+1}</span><strong>Email</strong>${icon('mail',22)}${icon('arrow',17)}</a>`:''}</div><p class="contact-signoff">Ideas are cheap. Making things real is everything.</p></div>`;}
+function contact(site){return `<div class="app-padding contact-page"><span class="eyebrow">LET'S MAKE SOMETHING REAL</span><div class="contact-main"><div><h1>有点子？<br><em>聊一聊。</em></h1><p>AI 产品、开源协作、企业服务，或者只是打个招呼。</p></div><div class="contact-orb"><span>✳</span></div></div><div class="app-contact"><span>微信</span> <strong class="wechat-id">AIPMAndy</strong> <button data-wechat>复制微信号</button><span role="status"></span></div><div class="contact-links">${site.links.map((l,i)=>`<a href="${e(safeURL(l.url))}" target="_blank" rel="noopener noreferrer"><span>0${i+1}</span><strong>${e(l.label)}</strong>${icon(l.icon,22)} ${icon('external',17)}</a>`).join('')}${site.email?`<a href="mailto:${e(site.email)}"><span>0${site.links.length+1}</span><strong>Email</strong>${icon('mail',22)}${icon('arrow',17)}</a>`:''}</div><p class="contact-signoff">Ideas are cheap. Making things real is everything.</p></div>`;}
 function settings(state){return `<div class="settings-page"><aside class="settings-left"><div class="settings-header">${icon('settings',23)}<div><strong>系统设置</strong><small>Personalize everything</small></div></div><button class="active">${icon('sun',18)} 外观与显示</button><button data-open="about">${icon('user',18)} 个人资料</button><button data-open="files">${icon('folder',18)} 内容空间</button><div class="settings-version">OSWebsite v1.0.0<br>Built for the open web.</div></aside><div class="settings-content"><h1>外观与显示</h1><p>你的网站，你的风格。所有设置将保存在当前浏览器。</p><section><h3>视觉主题 <span>05 STYLES</span></h3><div class="settings-themes">${THEMES.map(t=>`<button data-theme="${t.id}" class="settings-theme ${state.theme===t.id?'active':''}"><span class="settings-theme-preview" style="background:${t.preview}"></span><span>${e(t.cn)}</span><small>${e(t.name)}</small></button>`).join('')}</div></section><section><h3>设备外壳 <span>05 DEVICES</span></h3><div class="settings-devices">${DEVICES.map(d=>`<button data-device="${d.id}" class="${state.device===d.id?'active':''}">${icon(d.icon,18)} ${e(d.name)}</button>`).join('')}</div></section><section class="settings-rows"><h3>交互偏好</h3><label class="settings-toggle"><div><strong>动态效果</strong><small>柔和过渡和微交互</small></div><input type="checkbox" data-setting="motion" ${state.motion?'checked':''}><i></i></label><label class="settings-toggle"><div><strong>桌面小组件</strong><small>展示时间和快捷项目卡</small></div><input type="checkbox" data-setting="widgets" ${state.widgets?'checked':''}><i></i></label></section></div></div>`;}
 function getAppContent(id,state){const {site}=state;if(id.startsWith('project:'))return projectDetail(site,id.slice(8));if(id.startsWith('gallery:'))return galleryDetail(id.slice(8));switch(id){case'about':return about(site);case'projects':return projects(site,state.projectFilter);case'files':return files(site);case'gallery':return gallery();case'notes':return notes(site,state.notes);case'tasks':return tasks(state.tasks);case'terminal':return terminal(site);case'browser':return browser(site);case'analytics':return analytics();case'contact':return contact(site);case'settings':return settings(state);default:return `<div class="app-padding">Unknown app: ${e(id)}</div>`;}}
 function titleForApp(id,site){if(id.startsWith('project:'))return site.projects.find(x=>x.id===id.slice(8))?.name||'项目';if(id.startsWith('gallery:'))return '灵感画廊';return APPS.find(a=>a.id===id)?.name||'OSWebsite';}
@@ -216,7 +742,7 @@ function titleForApp(id,site){if(id.startsWith('project:'))return site.projects.
 
 const url = new URL(location.href);
 const saved = readJSON('preferences',{});
-const defaults = {theme:'nebula',device:'mac',motion:true,widgets:true};
+const defaults = {theme:'solstice',device:window.innerWidth<680?'ios':'mac',motion:true,widgets:true};
 const startup = {...defaults,...saved};
 const paramsDevice = DEVICES.find(d=>d.id===url.searchParams.get('device'))?.id;
 const paramsTheme = THEMES.find(t=>t.id===url.searchParams.get('theme'))?.id;
@@ -231,6 +757,7 @@ const state = {
  windows:[],topZ:20,winCount:0,scale:1,palette:false,dragTask:null,toastTimeout:null,terminalLines:[],
  launchCount:0
 };
+const studioText=(zh,en)=>window.siteUI?.english?en:zh;
 const deviceFor=()=>DEVICES.find(d=>d.id===state.device)||DEVICES[0];
 const isPhone=()=>deviceFor().type==='phone';
 const prefSave=()=>saveJSON('preferences',{theme:state.theme,device:state.device,motion:state.motion,widgets:state.widgets});
@@ -241,40 +768,58 @@ const textSmall=(s)=>`<span class="eyebrow">${e(s)}</span>`;
 const isKnownApp=id=>APPS.some(a=>a.id===id)||id.startsWith('project:')&&state.site.projects.some(p=>p.id===id.slice(8))||id.startsWith('gallery:')&&/^(0[1-6])$/.test(id.slice(8));
 
 function renderApp(){document.body.dataset.theme=state.theme;document.body.dataset.motion=state.motion?'on':'off';document.body.dataset.mode=state.mode;
- const root=$('#app');root.innerHTML=state.mode==='studio'?studioHTML():viewerHTML();renderSystem();if(state.mode==='studio')updateInspector();setTimeout(updateLayout,0);
+ const root=$('#app');root.innerHTML=state.mode==='studio'?studioHTML():viewerHTML();renderSystem();if(state.mode==='studio')updateInspector();window.siteUI?.apply();setTimeout(updateLayout,0);
 }
-function studioHTML(){return `<div class="studio-shell"><aside class="studio-sidebar"><div class="sidebar-brand">${logo()}<span><strong>OSWebsite</strong><small>YOUR DIGITAL UNIVERSE</small></span><span class="brand-dot"></span></div>
-<div class="sidebar-workspace"><div class="workspace-avatar">A</div><div><strong>${e(state.site.shortName||'Creator')}'s workspace</strong><small>FREE • COMMUNITY EDITION</small></div>${icon('chevron',15)}</div>
-<div class="sidebar-label">WORKSPACE</div><nav class="side-nav" aria-label="Studio navigation">
-${[{id:'overview',icon:'layout',name:'工作台'},{id:'appearance',icon:'sun',name:'外观与主题'},{id:'apps',icon:'grid',name:'应用程序'},{id:'content',icon:'note',name:'内容配置'},{id:'deploy',icon:'globe',name:'发布与分享'}].map(n=>`<button data-panel="${n.id}" class="${state.panel===n.id?'active':''}">${icon(n.icon,18)} ${n.name} ${state.panel===n.id?'<span class="nav-active-dot"></span>':''}</button>`).join('')}</nav>
-<div class="sidebar-divider"></div><div class="sidebar-label">INSTALLED APPS <span>${APPS.length}</span></div><div class="sidebar-apps">${APPS.slice(0,8).map(a=>`<button class="sidebar-app" data-open="${a.id}" title="打开${a.name}">${appIcon(a,16)}<span>${e(a.name)}</span>${icon('chevron',13)}</button>`).join('')}</div>
-<div class="sidebar-bottom"><div class="side-quote"><span>✳</span><p>Good ideas deserve<br>beautiful spaces.</p><small>OPEN SOURCE. OPEN POSSIBILITIES.</small></div><a href="https://github.com/AIPMAndy" target="_blank" rel="noopener noreferrer">${icon('github',18)} AIPMAndy <span>${icon('external',14)}</span></a></div></aside>
-<section class="studio-main"><header class="studio-header"><div class="header-path">WORKSPACE <span>/</span> <strong>Preview studio</strong> <span class="header-live"><i></i> LIVE</span></div><div class="header-actions"><button class="ghost-btn" data-palette-trigger title="搜索应用 (⌘ K)">${icon('search',17)} <span>快速查找</span> <kbd>⌘ K</kbd></button><button class="icon-btn" data-open="settings" title="系统设置">${icon('settings',18)}</button><button class="primary-btn header-publish" data-mode="site">${icon('external',15)} 预览网站</button></div></header>
-<div class="preview-top"><div><div class="preview-eyebrow">INTERACTIVE PREVIEW <span class="preview-pulse"></span></div><h1>你的世界，<em>随心切换。</em></h1><p>不是一张网页截图，而是一整套可以交互的数字空间。</p></div><div class="view-legend">${icon('sparkles',17)} INTERACTIVE OS EXPERIENCE</div></div>
-<div class="device-toolbar"><div class="device-tabs" role="group" aria-label="设备预览">${DEVICES.map(d=>`<button data-device="${d.id}" class="device-tab ${state.device===d.id?'active':''}" title="预览 ${d.name}">${icon(d.icon,17)}<span>${e(d.name)}</span></button>`).join('')}</div><div class="toolbar-right"><span class="preview-resolution" id="resolution-label">${deviceFor().width} × ${deviceFor().height}</span><span class="toolbar-divider"></span><button class="icon-btn" data-reset-view title="重置预览">${icon('refresh',16)}</button><button class="icon-btn" data-mode="site" title="全屏网站模式">${icon('maximize',16)}</button></div></div>
-<div class="stage" id="stage"><div class="stage-viewport" id="stage-viewport"><div id="device-host"></div></div></div>
-<div class="stage-footer"><div class="stage-status">${icon('check',14)} <span>本地实时预览</span><b>•</b> <span>无需后端服务</span></div><div>尝试打开应用、切换主题、拖动窗口 <span>✳</span></div></div></section>
-<aside class="studio-inspector"><div class="inspector-header"><span>${icon('layout',16)} INSPECTOR</span><button class="inspector-more" data-palette-trigger title="快速操作">${icon('more',18)}</button></div><div class="inspector-body" id="inspector-body"></div><div class="inspector-bottom"><span>${icon('help',15)} 所有修改仅保存在当前浏览器</span><strong>OSW / V1.0</strong></div></aside></div><div id="modal-root"></div><div id="toast-root" role="status"></div><div id="os-live" class="sr-only" aria-live="polite"></div>`;}
-function viewerHTML(){return `<main class="viewer-stage" id="stage"><div class="stage-viewport" id="stage-viewport"><div id="device-host"></div></div><div class="viewer-controls"><button data-mode="studio" title="返回设计工作台">${icon('layout',17)} <span>Studio</span></button><button data-palette-trigger title="搜索应用">${icon('search',17)}</button><button data-open="settings" title="设置">${icon('settings',17)}</button></div></main><div id="modal-root"></div><div id="toast-root" role="status"></div><div id="os-live" class="sr-only" aria-live="polite"></div>`;}
+function studioHTML(){
+ const panels=[['overview','layout','工作台'],['appearance','sun','外观'],['content','note','内容'],['apps','grid','应用'],['deploy','globe','分享']];
+ return `<div class="editor" data-view="${state.panel}">
+ <header class="editor-top"><a href="#app" class="editor-name">${logo()}OSWebsite</a>
+ <nav aria-label="编辑工作区">${panels.map(([id,glyph,title])=>`<button data-panel="${id}" aria-pressed="${id===state.panel}">${icon(glyph,17)} ${title}</button>`).join('')}</nav>
+ <div class="editor-actions"><button data-palette-trigger title="搜索应用" aria-label="搜索应用">${icon('search',17)}</button><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button>
+ <button class="preview-go" data-mode="site">${icon('external',15)} <span>预览网站</span></button></div></header>
+ <aside class="studio-inspector" id="inspector" aria-label="网站设置"><div class="inspector-body" id="inspector-body"></div></aside>
+ <main class="studio-main" aria-label="设备预览">
+ <div class="device-toolbar">
+ <div class="device-tabs" role="group" aria-label="设备预览">${DEVICES.map(d=>`<button data-device="${d.id}" aria-label="${d.name}" aria-pressed="${state.device===d.id}" class="device-tab ${state.device===d.id?'active':''}" title="${d.name}">${icon(d.icon,17)}<span>${e(d.name)}</span></button>`).join('')}</div>
+ <div class="toolbar-right"><button class="icon-btn" data-reset-view title="重置预览">${icon('refresh',16)}</button><button class="icon-btn" data-mode="site" title="全屏网站模式">${icon('maximize',16)}</button></div></div>
+ <div class="stage" id="stage"><div class="stage-viewport" id="stage-viewport"><div id="device-host"></div></div></div>
+ <div class="canvas-info"><span>INTERACTIVE PREVIEW</span><span id="resolution-label"></span><button data-open="settings">${icon('settings',14)} 系统设置</button></div>
+ </main>
+ <footer class="editor-footer" id="brand-contact">
+ <div><span>微信</span> <strong id="wechat-id">AIPMAndy</strong> <button data-wechat id="copy-wechat">复制微信号</button><span role="status" id="wechat-status"></span></div>
+ <div><a href="https://x.com/AIPMAndy">X @AIPMAndy</a><a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="https://github.com/AIPMAndy/OSWebsite">GitHub ↗</a></div>
+ </footer>
+ </div><div id="modal-root"></div><div id="toast-root" role="status"></div><div id="os-live" class="sr-only" aria-live="polite"></div>`;
+}
+function viewerHTML(){return `<main class="viewer-stage" id="stage"><div class="stage-viewport" id="stage-viewport"><div id="device-host"></div></div><div class="viewer-controls"><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button><button data-open="contact" title="联系 Andy">${icon('mail',16)}</button><button data-mode="studio" title="返回设计工作台">${icon('layout',17)} <span>Studio</span></button><button data-palette-trigger title="搜索应用">${icon('search',17)}</button><button data-open="settings" title="设置">${icon('settings',17)}</button></div></main><div id="modal-root"></div><div id="toast-root" role="status"></div><div id="os-live" class="sr-only" aria-live="polite"></div>`;}
 
-function inspectorThemeCards(){return `<div class="theme-grid">${THEMES.map(t=>`<button data-theme="${t.id}" class="theme-choice ${state.theme===t.id?'selected':''}" aria-label="选择 ${t.cn} 主题"><span class="theme-preview" style="background:${t.preview}"><i></i></span><span class="theme-choice-name">${e(t.cn)}</span><small>${e(t.name)}</small>${state.theme===t.id?`<span class="theme-check">${icon('check',12)}</span>`:''}</button>`).join('')}</div>`;}
+function inspectorThemeCards(){return `<div class="theme-grid">${THEMES.map(t=>`<button data-theme="${t.id}" class="theme-choice ${state.theme===t.id?'selected':''}" aria-pressed="${state.theme===t.id}"><span class="theme-preview" style="background:${t.preview}"><i></i></span><span class="theme-choice-name">${e(t.cn)}</span><small>${e(t.name)}</small>${state.theme===t.id?`<span class="theme-check">${icon('check',12)}</span>`:''}</button>`).join('')}</div>`;}
 function inspectorDeviceCards(){return `<div class="inspector-device-list">${DEVICES.map(d=>`<button data-device="${d.id}" class="${state.device===d.id?'selected':''}">${icon(d.icon,18)} <span>${e(d.name)}</span><small>${d.width}×${d.height}</small>${state.device===d.id?icon('check',15):''}</button>`).join('')}</div>`;}
-function inspectorHTML(){const section=(title,description,inner)=>`<section class="inspector-section"><div class="inspector-section-header"><h3>${title}</h3>${description?`<small>${description}</small>`:''}</div>${inner}</section>`;
-if(state.panel==='overview')return `<div class="inspector-intro"><span class="intro-cube">✳</span><strong>Make it yours.</strong><p>把作品集、品牌和创意变成一个真正值得探索的网站。</p></div>${section('视觉主题','5 STYLES',inspectorThemeCards())}${section('当前设备','DEVICE PREVIEW',`<div class="device-info-card">${icon(deviceFor().icon,23)}<span><strong>${deviceFor().name} Simulator</strong><small>${deviceFor().width} × ${deviceFor().height} CSS px</small></span><button data-panel="appearance">切换 ${icon('chevron',13)}</button></div>`)}${section('快速打开','QUICK ACTIONS',`<div class="quick-action-grid"><button data-open="projects">${icon('grid',17)} 项目展厅</button><button data-open="gallery">${icon('image',17)} 灵感画廊</button><button data-open="terminal">${icon('terminal',17)} 终端</button><button data-open="tasks">${icon('check',17)} 任务看板</button></div>`)}<div class="inspector-highlight">${icon('sparkles',18)} <span>TIP: 按 <kbd>⌘</kbd> + <kbd>K</kbd> 搜索任何应用。</span></div>`;
+function inspectorHTML(){const section=(title,description,inner)=>`<section class="inspector-section"><div class="inspector-section-header"><h2>${title}</h2>${description?`<small>${description}</small>`:''}</div>${inner}</section>`;
+if(state.panel==='overview')return `
+ <div class="builder"><small>OSWebsite　/　STUDIO</small><h1>设计你的 <br>个人主页</h1><p>选一套主题，换上自己的名字。预览里的应用都可以打开。</p></div>
+ ${section('选择主题','05 THEMES',inspectorThemeCards())}
+ <div class="editor-steps"><button class="edit-copy" data-panel="content">${icon('note',18)} 编辑我的主页 ${icon('arrow',16)}</button>
+ <button data-panel="apps">${icon('grid',18)} 查看 11 个应用 ${icon('chevron',16)}</button>
+ <button data-panel="deploy">${icon('globe',18)} 分享与导出 ${icon('chevron',16)}</button></div>
+ <div class="editor-tip"><span>⌘ K</span> 快速查找应用或项目</div>`;
 if(state.panel==='appearance')return `${section('主题引擎','05 DISTINCT WORLDS',inspectorThemeCards())}${section('设备模拟','MULTI-DEVICE',inspectorDeviceCards())}${section('动态与桌面','PREFERENCES',`<label class="inspector-toggle"><span><strong>动态效果</strong><small>流畅过渡与微动效</small></span><input type="checkbox" data-setting="motion" ${state.motion?'checked':''}><i></i></label><label class="inspector-toggle"><span><strong>桌面小组件</strong><small>时间及项目卡片</small></span><input type="checkbox" data-setting="widgets" ${state.widgets?'checked':''}><i></i></label>`)}`;
 if(state.panel==='apps')return `<div class="inspector-intro compact"><span class="intro-cube">${icon('grid',22)}</span><strong>App Library</strong><p>11 个可交互应用，一套网站内容。</p></div><div class="inspector-app-list">${APPS.map(a=>`<button data-open="${a.id}">${appIcon(a,21)}<span><strong>${a.name}</strong><small>${a.description}</small></span>${icon('arrow',15)}</button>`).join('')}</div>`;
-if(state.panel==='content')return `<div class="inspector-intro compact"><span class="intro-cube">${icon('note',22)}</span><strong>站点内容</strong><p>编辑品牌文字并实时预览。也可以导出 JSON，在代码里继续扩展。</p></div><form id="site-form" class="site-edit-form"><label>品牌名称<input name="brand" maxlength="64" value="${e(state.site.brand)}"></label><label>短名称<input name="shortName" maxlength="32" value="${e(state.site.shortName)}"></label><label>身份介绍<input name="role" maxlength="100" value="${e(state.site.role)}"></label><label>一句话主张<textarea name="tagline" maxlength="180" rows="3">${e(state.site.tagline)}</textarea></label><button type="submit" class="primary-btn">${icon('check',16)} 保存并预览</button></form><div class="inspector-button-list"><button data-export-config>${icon('download',17)} 导出当前配置</button><button data-import-config>${icon('upload',17)} 导入 JSON 配置</button><input type="file" id="config-file-input" accept="application/json,.json" hidden></div><p class="inspector-caution">本地修改不会写入 Git 仓库。正式发布时请更新 <code>src/config.js</code>。</p>`;
-return `<div class="inspector-intro compact"><span class="intro-cube">${icon('globe',22)}</span><strong>Ship it to the world.</strong><p>零构建工具依赖，直接发布到静态托管平台。</p></div><div class="deploy-steps"><div><span>01</span><strong>修改配置</strong><p>编辑 <code>src/config.js</code>，填入自己的品牌、链接和作品。</p></div><div><span>02</span><strong>提交 GitHub</strong><p>推送项目目录，然后开启 GitHub Pages，或连接 Vercel / Netlify。</p></div><div><span>03</span><strong>使用访客地址</strong><p>在网站 URL 后加 <code>?mode=site</code>，获得完整的作品集体验。</p></div></div><div class="inspector-button-list"><button data-copy-site>${icon('copy',16)} 复制访客预览地址</button><button data-mode="site">${icon('eye',16)} 打开访客预览</button><button data-export-config>${icon('download',16)} 下载站点配置</button></div>`;}
-function updateInspector(){const target=$('#inspector-body');if(target)target.innerHTML=inspectorHTML();$$('[data-panel]').forEach(b=>b.classList.toggle('active',b.dataset.panel===state.panel));}
+if(state.panel==='content')return `<div class="inspector-intro compact"><span class="intro-cube">${icon('note',22)}</span><strong>站点内容</strong><p>保存后更新本机预览。你也可以导出 JSON，继续编辑。</p></div><form id="site-form" class="site-edit-form"><label>品牌名称<input name="brand" maxlength="64" value="${e(state.site.brand)}"></label><label>短名称<input name="shortName" maxlength="32" value="${e(state.site.shortName)}"></label><label>身份介绍<input name="role" maxlength="100" value="${e(state.site.role)}"></label><label>一句话主张<textarea name="tagline" maxlength="180" rows="3">${e(state.site.tagline)}</textarea></label><button type="submit" class="primary-btn">${icon('check',16)} 保存并预览</button></form><div class="inspector-button-list"><button data-export-config>${icon('download',17)} 导出当前配置</button><button data-import-config>${icon('upload',17)} 导入 JSON 配置</button><input type="file" id="config-file-input" accept="application/json,.json" hidden></div><p class="inspector-caution">本地修改不会写入 Git 仓库。正式发布时请更新 <code>src/config.js</code>。</p>`;
+return `<div class="inspector-intro compact"><span class="intro-cube">${icon('globe',22)}</span><strong>Ship it to the world.</strong><p>预览链接只分享主题。本机编辑的内容需要先导出配置并更新网站。</p></div><div class="deploy-steps"><div><span>01</span><strong>修改配置</strong><p>编辑 <code>src/config.js</code>，填入自己的品牌、链接和作品。</p></div><div><span>02</span><strong>提交 GitHub</strong><p>推送项目目录，然后开启 GitHub Pages，或连接 Vercel / Netlify。</p></div><div><span>03</span><strong>使用访客地址</strong><p>在网站 URL 后加 <code>?mode=site</code>，获得完整的作品集体验。</p></div></div><div class="inspector-button-list"><button data-copy-site>${icon('copy',16)} 复制访客预览地址</button><button data-mode="site">${icon('eye',16)} 打开访客预览</button><button data-export-config>${icon('download',16)} 下载站点配置</button></div>`;}
+function updateInspector(){const target=$('#inspector-body');if(target)target.innerHTML=inspectorHTML();
+ const editor=$('.editor');if(editor)editor.dataset.view=state.panel;
+ $$('.editor-top [data-panel]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel===state.panel)));
+ if(target)window.siteUI?.localize(target);}
 
 function renderSystem(){const host=$('#device-host');if(!host)return;const d=deviceFor();host.innerHTML=`<div class="device-shell ${d.type==='phone'?'is-phone':''} device-${d.id} ${state.mode==='site'?'device-native':''}" data-os="${d.id}"><div class="device-edge"></div><div class="device-screen" id="device-screen"><div class="os-surface">${isPhone()?renderPhone():renderDesktop()}<div id="os-windows" class="window-layer"></div></div></div></div>`;
  renderWindows();if(state.mode==='studio')updateInspector();updateLayout();}
 function renderDesktop(){return `<div class="wallpaper"><div class="wallpaper-orb wallpaper-orb-one"></div><div class="wallpaper-orb wallpaper-orb-two"></div><div class="wallpaper-grid"></div><div class="wallpaper-noise"></div></div>
-<header class="os-menubar"><div class="os-menu-left"><button class="os-menu-brand" data-open="about">✳</button><strong>${state.device==='windows'?'OSWebsite':e(state.site.shortName)+' OS'}</strong><button data-palette-trigger>文件</button><button data-open="projects">项目</button><button data-open="gallery">画廊</button><button data-open="settings">偏好设置</button></div><div class="os-menu-right"><span class="os-top-label">${icon('wifi',15)} ${icon('battery',18)}</span><span class="os-status-dot"></span><span data-clock>${clock()}</span></div></header>
+<header class="os-menubar"><div class="os-menu-left"><button class="os-menu-brand" aria-label="关于我" data-open="about"><span aria-hidden="true">✳</span></button><strong>${state.device==='windows'?'OSWebsite':e(state.site.shortName)+' OS'}</strong><button data-palette-trigger>文件</button><button data-open="projects">项目</button><button data-open="gallery">画廊</button><button data-open="settings">偏好设置</button></div><div class="os-menu-right"><span class="os-top-label">${icon('wifi',15)} ${icon('battery',18)}</span><span class="os-status-dot"></span><span data-clock>${clock()}</span></div></header>
 <div class="desktop-icons">${['files','projects','about','gallery'].map(id=>{const a=appById(id);return `<button class="desktop-icon" data-open="${id}">${appIcon(a,27)}<span>${e(a.name)}</span></button>`;}).join('')}</div>
-<main class="desktop-content"><div class="desk-welcome"><div class="welcome-deco"><span>✳</span><small>EST. 2017</small></div><div class="welcome-eyebrow"><i></i> OPEN TO NEW IDEAS <span> / 01</span></div><span class="welcome-overline">HELLO, WORLD. I'M</span><h1>${e(state.site.shortName)}<span class="welcome-period">.</span></h1><p class="welcome-tagline">${e(state.site.tagline)}</p><div class="welcome-actions"><button class="welcome-primary" data-open="projects">探索项目 ${icon('arrow',17)}</button><button class="welcome-secondary" data-open="about">关于我 ${icon('external',15)}</button></div><div class="welcome-bottom"><span class="tiny-spacer">✳</span><span>BUILD / EXPLORE / SHARE</span><span>SCROLL INSIDE TO EXPLORE →</span></div></div>
+<div class="desktop-content"><div class="desk-welcome"><div class="welcome-deco"><span>✳</span><small>EST. 2017</small></div><div class="welcome-eyebrow"><i></i> OPEN TO NEW IDEAS <span> / 01</span></div><span class="welcome-overline">HELLO, WORLD. I'M</span><h1>${e(state.site.shortName)}<span class="welcome-period">.</span></h1><p class="welcome-tagline">${e(state.site.tagline)}</p><div class="welcome-actions"><button class="welcome-primary" data-open="projects">探索项目 ${icon('arrow',17)}</button><button class="welcome-secondary" data-open="about">关于我 ${icon('external',15)}</button></div><div class="welcome-bottom"><span class="tiny-spacer">✳</span><span>BUILD / EXPLORE / SHARE</span><span>SCROLL INSIDE TO EXPLORE →</span></div></div>
 ${state.widgets?`<aside class="desktop-widgets"><div class="widget-time"><span>${dateText()}</span><strong data-widget-time>${clock()}</strong><small>${e(state.site.role)}</small></div><button class="widget-feature" data-open="projects"><span class="widget-feature-label">FEATURED SPACE ${icon('arrow',15)}</span><div class="widget-feature-art"><span>OS / 01</span><b>Make<br>something<br>real.</b><span class="widget-feature-star">✳</span></div><span class="widget-feature-foot">项目展厅 <b>VIEW PROJECTS ↗</b></span></button><button class="widget-mini" data-open="notes">${icon('note',17)} <span>有新想法？写下来。</span> ${icon('arrow',14)}</button></aside>`:''}
-</main>${desktopDock()}${state.device==='windows'?`<div class="windows-launcher" id="win-launcher" hidden><h3>Pinned apps</h3><div>${APPS.slice(0,8).map(a=>`<button data-open="${a.id}">${appIcon(a,22)}<span>${a.name}</span></button>`).join('')}</div></div>`:''}`;}
+</div>${desktopDock()}${state.device==='windows'?`<div class="windows-launcher" id="win-launcher" hidden><h3>Pinned apps</h3><div>${APPS.slice(0,8).map(a=>`<button data-open="${a.id}">${appIcon(a,22)}<span>${a.name}</span></button>`).join('')}</div></div>`:''}`;}
 function desktopDock(){const items=APPS.filter(a=>a.inDock);return `<nav class="os-dock" aria-label="常用应用">${state.device==='windows'?`<button class="dock-start" data-win-start title="开始菜单">${icon('grid',24)}</button>`:''}${items.map(a=>`<button class="dock-item" data-open="${a.id}" title="${a.name}">${appIcon(a,25)}<span class="dock-tooltip">${e(a.name)}</span>${state.windows.find(w=>w.id===a.id&&!w.minimized)?'<i class="dock-indicator"></i>':''}</button>`).join('')}<span class="dock-separator"></span><button class="dock-item dock-search" data-palette-trigger title="搜索应用">${icon('search',22)}<span class="dock-tooltip">快捷搜索</span></button></nav>`;}
 function renderPhone(){const d=deviceFor();const ios=state.device==='ios';const topApps=APPS.filter(a=>a.id!=='settings');return `<div class="wallpaper phone-wallpaper"><div class="wallpaper-orb wallpaper-orb-one"></div><div class="wallpaper-orb wallpaper-orb-two"></div><div class="wallpaper-grid"></div></div>
 <div class="phone-top-status"><b data-clock>${clock()}</b>${ios?'<span class="phone-dynamic-island"></span>':'<span class="phone-camera-dot"></span>'}<span class="phone-signals">${icon('wifi',15)}${icon('battery',18)}</span></div>
@@ -286,36 +831,123 @@ ${!ios?`<div class="android-search" data-palette-trigger>${icon('search',16)} <s
 
 function getWindowDims(id){const d=deviceFor();let w= id==='terminal'?680:id==='settings'?820:id==='tasks'?900:id==='gallery'?850:id==='projects'?900:800;
 let h=id==='terminal'?460:id==='settings'?550:Math.min(590,d.height-125);if(d.type==='tablet'){w=Math.min(w,d.width-64);h=Math.min(h,d.height-96);}else{w=Math.min(w,d.width-100);h=Math.min(h,d.height-110);}return {w,h};}
-function openApp(id){if(!isKnownApp(id))return;const existing=state.windows.find(w=>w.id===id);if(existing){existing.minimized=false;existing.z=++state.topZ;renderWindows();return;}
-if(isPhone())state.windows=[];
-const {w,h}=getWindowDims(id);const d=deviceFor();const offset=(state.winCount++%4)*22;state.windows.push({id,w,h,x:Math.max(28,Math.round((d.width-w)/2)+offset),y:Math.max(45,Math.round((d.height-h)/2)-10+offset),minimized:false,maximized:false,z:++state.topZ});renderWindows();}
-function closeApp(id){state.windows=state.windows.filter(w=>w.id!==id);renderWindows();}
+function rememberOrigin(trigger){
+ const parent=trigger?.closest('.os-window');
+ const attr=['data-project','data-gallery','data-open'].find(key=>trigger?.hasAttribute(key));
+ const selector=attr?'['+attr+'="'+CSS.escape(trigger.getAttribute(attr))+'"]':'';
+ return {
+  parent:parent?.dataset.windowId,
+  scroll:parent?.querySelector('.window-content')?.scrollTop||0,
+  selector,
+  launcher:parent?null:trigger
+ };
+}
+function enterWindow(id){
+ const root=$('.os-window[data-window-id="'+CSS.escape(id)+'"]');
+ const target=root?.querySelector('.terminal-input')||root?.querySelector('[data-close]');
+ target?.focus();
+}
+function openApp(id,trigger=document.activeElement){
+ if(!isKnownApp(id))return;
+ const origin=rememberOrigin(trigger);
+ const existing=state.windows.find(w=>w.id===id);
+ if(existing){
+  if(isPhone())state.windows=state.windows.slice(0,state.windows.indexOf(existing)+1);
+  existing.minimized=false;existing.z=++state.topZ;
+ }else{
+  if(isPhone()&&!origin.parent)state.windows=[];
+  const {w,h}=getWindowDims(id),d=deviceFor(),offset=(state.winCount++%4)*22;
+  state.windows.push({id,w,h,origin,x:Math.max(28,Math.round((d.width-w)/2)+offset),y:Math.max(45,Math.round((d.height-h)/2)-10+offset),minimized:false,maximized:false,z:++state.topZ});
+ }
+ renderWindows();
+ enterWindow(id);
+}
+function closeApp(id){
+ const origin=state.windows.find(w=>w.id===id)?.origin;
+ state.windows=state.windows.filter(w=>w.id!==id);
+ const parent=state.windows.find(w=>w.id===origin?.parent&&!w.minimized);
+ if(parent)parent.z=++state.topZ;
+ renderWindows();
+ if(parent){
+  const frame=$('.os-window[data-window-id="'+CSS.escape(parent.id)+'"]');
+  if(frame){
+   frame.querySelector('.window-content').scrollTop=origin.scroll;
+   const control=origin.selector&&frame.querySelector(origin.selector);
+   if(control){control.focus({preventScroll:true});return}
+   enterWindow(parent.id);return;
+  }
+ }
+ if(origin?.launcher?.isConnected&&origin.launcher!==document.body){
+  origin.launcher.focus();return;
+ }
+ const launcher=origin?.selector&&$('#device-host '+origin.selector);
+ const fallback=$('#device-host [data-open="'+CSS.escape(id)+'"]')||$('button[data-palette-trigger]');
+ (launcher||fallback)?.focus();
+}
 function focusApp(id){const w=state.windows.find(w=>w.id===id);if(w){w.z=++state.topZ;const el=$(`.os-window[data-window-id="${CSS.escape(id)}"]`);if(el){el.style.zIndex=w.z;$$('.os-window').forEach(n=>n.classList.toggle('is-focused',n===el));}}}
 function renderWindows(){const layer=$('#os-windows');if(!layer)return;let windows=state.windows.filter(w=>!w.minimized);if(isPhone())windows=windows.slice(-1);
 layer.innerHTML=windows.map(w=>{const app=appById(w.id.startsWith('project:')?'projects':w.id.startsWith('gallery:')?'gallery':w.id);const mobile=isPhone();const baseClass=`os-window ${mobile?'mobile-window':''} ${w.maximized?'maximized':''} ${w.z===Math.max(...windows.map(x=>x.z))?'is-focused':''}`;
 const style=mobile?'':w.maximized?`left:14px;top:40px;width:calc(100% - 28px);height:calc(100% - 110px);z-index:${w.z}`:`left:${w.x}px;top:${w.y}px;width:${w.w}px;height:${w.h}px;z-index:${w.z}`;
-return `<section class="${baseClass}" data-window-id="${e(w.id)}" style="${style}"><header class="window-titlebar" data-drag-title="${e(w.id)}">${mobile?`<button class="mobile-back" data-close="${e(w.id)}">${icon('back',19)} 返回</button>`:`<div class="window-buttons"><button data-close="${e(w.id)}" aria-label="关闭窗口"></button><button data-min="${e(w.id)}" aria-label="最小化窗口"></button><button data-max="${e(w.id)}" aria-label="最大化窗口"></button></div>`}<div class="window-title-center">${appIcon(app,17)} <span>${e(titleForApp(w.id,state.site))}</span></div>${mobile?`<button class="mobile-window-dots" data-palette-trigger>${icon('more',20)}</button>`:`<div class="window-title-actions"><button data-palette-trigger title="搜索">${icon('search',16)}</button><button data-max="${e(w.id)}" title="放大">${icon('maximize',15)}</button></div>`}</header><div class="window-content">${getAppContent(w.id,state)}</div></section>`;}).join('');
+return `<section class="${baseClass}" data-window-id="${e(w.id)}" style="${style}"><header class="window-titlebar" data-drag-title="${e(w.id)}">${mobile?`<button class="mobile-back" data-close="${e(w.id)}">${icon('back',19)} 返回</button>`:`<div class="window-buttons"><button data-close="${e(w.id)}" aria-label="关闭窗口"></button><button data-min="${e(w.id)}" aria-label="最小化窗口"></button><button data-max="${e(w.id)}" aria-label="最大化窗口"></button></div>`}<div class="window-title-center">${appIcon(app,17)} <span>${e(titleForApp(w.id,state.site))}</span></div>${mobile?`<button class="mobile-window-dots" title="搜索应用" data-palette-trigger>${icon('more',20)}</button>`:`<div class="window-title-actions"><button data-palette-trigger title="搜索">${icon('search',16)}</button><button data-max="${e(w.id)}" title="放大">${icon('maximize',15)}</button></div>`}</header><div class="window-content">${getAppContent(w.id,state)}</div></section>`;}).join('');
 const dock=$('.os-dock');if(dock){const old=dock;old.outerHTML=desktopDock();}
- const inp=$('.terminal-input');if(inp)inp.focus();}
+ const inp=$('.os-window.is-focused .terminal-input');if(inp)inp.focus();}
 function updateLayout(){const host=$('#device-host');const stage=$('#stage');const vp=$('#stage-viewport');if(!host||!vp||!stage)return;const d=deviceFor();if(state.mode==='site'){
  host.style.width='100%';host.style.height='100%';host.style.transform='none';vp.style.width='100%';vp.style.height='100%';state.scale=1;return;}
- const rect=stage.getBoundingClientRect();if(rect.width<20||rect.height<20)return;const padding=d.type==='phone'?44:34;const frameW=d.width+(d.type==='phone'?20:0);const frameH=d.height+(d.type==='phone'?20:0);
+ const rect=stage.getBoundingClientRect();if(rect.width<20||rect.height<20)return;const padding=window.innerWidth<741?12:d.type==='phone'?24:30;const frameW=d.width+(d.type==='phone'?20:0);const frameH=d.height+(d.type==='phone'?20:0);
  const scale=Math.min(1.2,(rect.width-padding*2)/frameW,(rect.height-padding*2)/frameH);state.scale=Math.max(.2,scale);
  host.style.width=d.width+'px';host.style.height=d.height+'px';host.style.transform=`scale(${state.scale})`;vp.style.width=d.width*state.scale+'px';vp.style.height=d.height*state.scale+'px';
  const label=$('#resolution-label');if(label)label.textContent=`${d.width} × ${d.height} · ${Math.round(state.scale*100)}%`;}
-function setTheme(theme){if(!THEMES.some(t=>t.id===theme))return;state.theme=theme;prefSave();renderApp();toast(`已切换到 ${THEMES.find(t=>t.id===theme).cn}`);}
-function setDevice(device){if(!DEVICES.some(d=>d.id===device))return;state.device=device;state.windows=[];state.winCount=0;prefSave();renderApp();toast(`正在预览 ${deviceFor().name}`);}
+function setTheme(theme){if(!THEMES.some(t=>t.id===theme))return;state.theme=theme;prefSave();renderApp();const chosen=THEMES.find(t=>t.id===theme);
+ $('.theme-choice[data-theme="'+theme+'"]')?.focus({preventScroll:true});
+ toast(studioText('已切换到 '+chosen.cn,chosen.name+' selected'));}
+function setDevice(device){if(!DEVICES.some(d=>d.id===device))return;state.device=device;state.windows=[];state.winCount=0;prefSave();renderApp();$('.device-tab[data-device="'+device+'"]')?.focus({preventScroll:true});toast(studioText('正在预览 ','Previewing ')+deviceFor().name);}
 function changeSetting(name,value){if(!['motion','widgets'].includes(name))return;state[name]=value;prefSave();renderApp();toast('偏好设置已保存');}
-function setPanel(panel){if(!['overview','appearance','apps','content','deploy'].includes(panel))return;state.panel=panel;updateInspector();}
-function modeChange(mode){const next=new URL(location.href);next.searchParams.set('mode',mode);if(mode==='site')next.searchParams.delete('device');location.href=next.toString();}
-function copySite(){const link=new URL(location.href);link.searchParams.set('mode','site');link.searchParams.delete('device');navigator.clipboard?.writeText(link.toString()).then(()=>toast('访客地址已复制'),()=>fallbackCopy(link.toString()))||fallbackCopy(link.toString());}
-function fallbackCopy(value){const a=document.createElement('textarea');a.value=value;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('访客地址已复制');}catch{toast('复制失败，请手动复制地址栏');}a.remove();}
+function setPanel(panel){if(!['overview','appearance','apps','content','deploy'].includes(panel))return;state.panel=panel;updateInspector();
+ const side=$('#inspector-body');if(side)side.scrollTop=0;
+ requestAnimationFrame(updateLayout);
+ if(window.innerWidth<741&&panel==='overview')$('.editor-top')?.scrollIntoView();}
+function previewUrl(mode){
+ const next=new URL(location.href);
+ next.searchParams.set('mode',mode);
+ next.searchParams.set('theme',state.theme);
+ if(mode==='site')next.searchParams.delete('device');
+ else next.searchParams.set('device',state.device);
+ return next;
+}
+function modeChange(mode){location.href=previewUrl(mode).toString()}
+async function copySite(button){
+ const next=previewUrl('site');
+ const link=next.protocol==='file:'?new URL('https://aipmandy.github.io/OSWebsite/'):next;
+ link.search='';link.hash='';
+ link.searchParams.set('mode','site');link.searchParams.set('theme',state.theme);
+ await window.siteUI.copyLink(button,link);
+}
+async function copyID(button){
+ const status=button.nextElementSibling;
+ try{await navigator.clipboard.writeText('AIPMAndy');status.textContent='已复制微信号 AIPMAndy'}
+ catch{status.textContent='请手动选中并复制微信号 AIPMAndy'}
+}
 function toast(text){const root=$('#toast-root');if(!root)return;root.innerHTML=`<div class="toast">${icon('check',18)} ${e(text)}</div>`;clearTimeout(state.toastTimeout);state.toastTimeout=setTimeout(()=>{if(root)root.innerHTML='';},3000);}
+function filterProjects(filter){
+ const app=$('.app-projects');
+ if(!app)return;
+ state.projectFilter=filter;
+ for(const button of app.querySelectorAll('[data-filter]')){
+  const active=button.dataset.filter===filter;
+  button.setAttribute('aria-pressed',String(active));
+  button.classList.toggle('selected',active);
+ }
+ const results=projectResults(state.site,filter);
+ app.querySelector('.result-count').textContent=results.count;
+ app.querySelector('.projects-grid').innerHTML=results.grid;
+}
+let paletteOpener;
 function togglePalette(show){state.palette=typeof show==='boolean'?show:!state.palette;const root=$('#modal-root');if(!root)return;
- if(!state.palette){root.innerHTML='';return;}
+ if(!state.palette){root.innerHTML='';paletteOpener?.focus({preventScroll:true});paletteOpener=null;return;}
+ paletteOpener=document.activeElement;
  root.innerHTML=`<div class="palette-overlay" data-palette-backdrop><div class="palette-dialog" role="dialog" aria-modal="true" aria-label="快捷搜索"><div class="palette-search">${icon('search',23)}<input id="palette-input" aria-label="搜索命令" placeholder="搜索应用、项目或输入指令..." autocomplete="off"><span>ESC</span></div><div class="palette-results" id="palette-results"></div><div class="palette-hint"><span>OSWebsite Command Center</span><span>选择一项以打开 ↵</span></div></div></div>`;updatePalette('');$('#palette-input')?.focus();}
-function updatePalette(text){const q=text.toLowerCase().trim();const items=[...APPS.map(a=>({type:'app',id:a.id,title:a.name,sub:a.english,icon:a.icon,color:a.color})),...state.site.projects.map(p=>({type:'project',id:p.id,title:p.name,sub:p.subtitle,icon:'grid',color:'purple'}))].filter(a=>[a.title,a.sub].some(s=>s.toLowerCase().includes(q))).slice(0,12);
-const root=$('#palette-results');if(root)root.innerHTML=items.length?items.map((a,i)=>`<button class="palette-result ${i===0?'palette-selected':''}" data-palette-open="${a.type==='project'?'project:':''}${e(a.id)}">${appIcon({icon:a.icon,color:a.color},20)}<span><strong>${e(a.title)}</strong><small>${e(a.sub)}</small></span>${icon('arrow',16)}</button>`).join(''):'<div class="palette-empty">没有找到匹配的结果</div>';}
+function updatePalette(text){const q=text.toLowerCase().trim();const items=[...APPS.map(a=>({type:'app',id:a.id,title:a.name,sub:a.english,icon:a.icon,color:a.color})),...state.site.projects.map(p=>({type:'project',id:p.id,title:p.name,sub:p.subtitle,icon:'grid',color:'purple'}))].filter(a=>[a.title,a.sub,window.siteUI.label(a.title),window.siteUI.label(a.sub)].some(s=>s?.toLowerCase().includes(q))).slice(0,12);
+const root=$('#palette-results');if(root)root.innerHTML=items.length?items.map((a,i)=>`<button class="palette-result ${i===0?'palette-selected':''}" data-palette-open="${a.type==='project'?'project:':''}${e(a.id)}">${appIcon({icon:a.icon,color:a.color},20)}<span><strong>${e(a.title)}</strong><small>${e(a.sub)}</small></span>${icon('arrow',16)}</button>`).join(''):'<div class="palette-empty"><span role="status">没有找到匹配的结果</span><button type="button" data-clear-search>清空搜索</button></div>';}
 function onTerminalCommand(text){const out=$('#terminal-output');if(!out)return;const input=text.trim();if(!input)return;const [cmd,...args]=input.split(/\s+/);if(cmd==='clear'){const greeting=$('.terminal-greeting',out);out.innerHTML=greeting?greeting.outerHTML:'';return;}
  const append=(content,klass='')=>{const line=document.createElement('div');line.className='term-line '+klass;line.textContent=content;out.appendChild(line);};append('visitor@oswebsite ~ % '+input,'cmd');
  switch(cmd.toLowerCase()){
@@ -342,11 +974,21 @@ function exportConfig(){const data={...state.site};downloadText('oswebsite.confi
 document.addEventListener('click',event=>{
  if(event.target.closest('[data-palette-backdrop]')&&!event.target.closest('.palette-dialog')){togglePalette(false);return;}
  const b=event.target.closest('button, a');if(!b)return;
+ if(b.dataset.filter){filterProjects(b.dataset.filter);return;}
+ if(b.hasAttribute('data-clear-search')){
+  const input=$('#palette-input');input.value='';updatePalette('');input.focus();return;
+ }
  if(b.hasAttribute('data-palette-open')){const id=b.dataset.paletteOpen;togglePalette(false);openApp(id);return;}
  if(b.hasAttribute('data-palette-trigger')){togglePalette();return;}
- if(b.dataset.open){openApp(b.dataset.open);return;}
- if(b.dataset.project){openApp('project:'+b.dataset.project);return;}
- if(b.dataset.gallery){openApp('gallery:'+b.dataset.gallery);return;}
+ if(b.dataset.open){
+  const current=b.closest('.os-window')?.dataset.windowId;
+  const source=state.windows.find(w=>w.id===current)?.origin;
+  if(current&&source?.parent===b.dataset.open&&state.windows.some(w=>w.id===source.parent)){
+   closeApp(current);return;
+  }
+  openApp(b.dataset.open,b);if(window.innerWidth<741&&state.mode==='studio')$('#stage')?.scrollIntoView({block:'center'});return;}
+ if(b.dataset.project){openApp('project:'+b.dataset.project,b);return;}
+ if(b.dataset.gallery){openApp('gallery:'+b.dataset.gallery,b);return;}
  if(b.dataset.close){closeApp(b.dataset.close);return;}
  if(b.dataset.min){const w=state.windows.find(w=>w.id===b.dataset.min);if(w)w.minimized=true;renderWindows();return;}
  if(b.dataset.max){const w=state.windows.find(w=>w.id===b.dataset.max);if(w)w.maximized=!w.maximized;renderWindows();return;}
@@ -354,7 +996,8 @@ document.addEventListener('click',event=>{
  if(b.dataset.device){setDevice(b.dataset.device);return;}
  if(b.dataset.panel){setPanel(b.dataset.panel);return;}
  if(b.dataset.mode){modeChange(b.dataset.mode);return;}
- if(b.hasAttribute('data-copy-site')){copySite();return;}
+ if(b.hasAttribute('data-copy-site')){copySite(b);return;}
+ if(b.hasAttribute('data-wechat')){copyID(b);return;}
  if(b.hasAttribute('data-export-config')){exportConfig();return;}
  if(b.hasAttribute('data-import-config')){$('#config-file-input')?.click();return;}
  if(b.hasAttribute('data-export-notes')){downloadText('my-notes.md',state.notes,'text/markdown;charset=utf-8');toast('笔记已导出');return;}
@@ -376,12 +1019,26 @@ document.addEventListener('submit',event=>{
  const form=event.target;
  if(form.id==='terminal-form'){event.preventDefault();const input=form.elements.namedItem('command');onTerminalCommand(input.value);input.value='';input.focus();return;}
  if(form.id==='task-add-form'){event.preventDefault();const input=form.elements.namedItem('title');const title=input.value.trim();if(!title)return;state.tasks.push({id:'t'+Date.now().toString(36),title:title.slice(0,120),lane:'todo'});saveJSON('tasks',state.tasks);renderWindows();toast('已添加到待开始');return;}
- if(form.id==='site-form'){event.preventDefault();const formData=new FormData(form);const fields=['brand','shortName','role','tagline'];const next={...readJSON('site-custom',{})};fields.forEach(k=>next[k]=String(formData.get(k)||'').trim());saveJSON('site-custom',next);state.site={...SITE,...next};renderApp();state.panel='content';updateInspector();toast('品牌配置已保存');return;}
+ if(form.id==='site-form'){event.preventDefault();const formData=new FormData(form);const fields=['brand','shortName','role','tagline'];const next={...readJSON('site-custom',{})};fields.forEach(k=>next[k]=String(formData.get(k)||'').trim());saveJSON('site-custom',next);state.site={...SITE,...next};renderApp();state.panel='content';updateInspector();toast('品牌配置已保存');if(window.innerWidth<741)$('#stage')?.scrollIntoView({block:'center'});return;}
 });
 document.addEventListener('keydown',event=>{
  if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'){event.preventDefault();togglePalette();return;}
  if((event.metaKey||event.ctrlKey)&&event.key===','){event.preventDefault();openApp('settings');return;}
- if(event.key==='Escape'&&state.palette){togglePalette(false);return;}
+ if(state.palette&&event.isComposing)return;
+ if(event.key==='Escape'&&state.palette){event.preventDefault();togglePalette(false);return;}
+ if(event.key==='Escape'&&!state.palette&&!event.isComposing){
+  const current=event.target.closest('.os-window');
+  if(current&&!event.target.closest('input,textarea,select,[contenteditable]')){
+   event.preventDefault();closeApp(current.dataset.windowId);return;
+  }
+ }
+ if(event.key==='Tab'&&state.palette){
+  const controls=$$('.palette-dialog input,.palette-dialog button');
+  const first=controls[0],last=controls[controls.length-1];
+  if(event.shiftKey&&event.target===first){event.preventDefault();last.focus()}
+  else if(!event.shiftKey&&event.target===last){event.preventDefault();first.focus()}
+  return;
+ }
  if(event.key==='Enter'&&state.palette&&event.target.id==='palette-input'){const first=$('.palette-result');if(first){event.preventDefault();first.click();}return;}
 });
 // Desktop windows: pointer-based dragging, accounting for scaled Studio previews.
@@ -398,9 +1055,15 @@ document.addEventListener('dragover',event=>{const lane=event.target.closest('[d
 document.addEventListener('dragleave',event=>{const lane=event.target.closest('[data-lane]');if(lane&&!lane.contains(event.relatedTarget))lane.classList.remove('drag-over');});
 document.addEventListener('drop',event=>{const lane=event.target.closest('[data-lane]');if(lane&&state.dragTask){event.preventDefault();updateTask(state.dragTask,lane.dataset.lane);}state.dragTask=null;$$('.drag-over').forEach(el=>el.classList.remove('drag-over'));});
 document.addEventListener('dragend',()=>{state.dragTask=null;$$('.drag-over').forEach(el=>el.classList.remove('drag-over'));});
+window.addEventListener('site-language',()=>{
+ filterProjects(state.projectFilter);
+ const label=$('.widget-time>span');if(label)label.textContent=dateText();
+ requestAnimationFrame(updateLayout);
+});
 window.addEventListener('resize',()=>requestAnimationFrame(updateLayout));
 setInterval(()=>{ $$('[data-clock]').forEach(el=>el.textContent=clock());$$('[data-widget-time]').forEach(el=>el.textContent=clock()); },15000);
 renderApp();
+if(window.ResizeObserver&&$('#stage'))new ResizeObserver(updateLayout).observe($('#stage'));
 // Public test surface: no destructive operations or browser APIs exposed.
 if(url.searchParams.has('smoke'))window.__OSWebsiteTest={getState:()=>({theme:state.theme,device:state.device,mode:state.mode,windows:state.windows.map(w=>w.id),appCount:APPS.length})};
 </script>

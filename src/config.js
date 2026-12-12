@@ -13,8 +13,9 @@ export const SITE = {
   email: '',
   links: [
     { label: 'GitHub', url: 'https://github.com/AIPMAndy', icon: 'github' },
-    { label: '个人网站', url: 'https://metaver.vip', icon: 'globe' },
-    { label: 'AI 求职与成长', url: 'https://www.a6no1.cn', icon: 'briefcase' }
+    { label: 'X @AIPMAndy', url: 'https://x.com/AIPMAndy', icon: 'globe' },
+    { label: '个人网站', url: 'https://metaver.vip/', icon: 'globe' },
+    { label: 'AI 求职与成长', url: 'https://www.a6no1.cn/', icon: 'briefcase' }
   ],
   highlights: [
     { label: '开始探索 AI', value: '2017' },
