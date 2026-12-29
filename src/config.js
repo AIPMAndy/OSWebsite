@@ -4,7 +4,7 @@
  * No visitor analytics or follower counts are fabricated.
  */
 export const SITE = {
-  brand: 'AI 酋长 Andy',
+  brand: 'AI酋长Andy',
   shortName: 'Andy',
   role: '星觉 AI 创始人 / AI 产品专家',
   tagline: '让 AI 变成每个人的真实生产力。',
