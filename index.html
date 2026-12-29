@@ -10,13 +10,15 @@
 
   <link rel="stylesheet" href="./src/styles.css">
   <script type="module" src="./src/main.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/OSWebsite/#website","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/OSWebsite/#webpage","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","description":"OSWebsite — 将个人主页升级成可交互的操作系统。五种视觉主题，五种设备外壳，丰富的内置应用，零依赖部署。","inLanguage":["zh-CN","en"],"isPartOf":{"@id":"https://aipmandy.github.io/OSWebsite/#website"},"author":{"@id":"https://metaver.vip/#person"}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/OSWebsite/llms.txt" title="llms.txt">
+<script type="application/ld+json" id="page-facts">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://metaver.vip/#person","name":"AI酋长Andy","alternateName":"AIPMAndy","url":"https://metaver.vip/","sameAs":["https://github.com/AIPMAndy/AIPMAndy","https://x.com/AIPMAndy"],"jobTitle":"AI 产品与内容创作者"},{"@type":"WebSite","@id":"https://aipmandy.github.io/OSWebsite/#website","name":"OSWebsite — Your corner of the internet, reimagined.","url":"https://aipmandy.github.io/OSWebsite/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://metaver.vip/#person"}},{"@type":"WebPage","@id":"https://aipmandy.github.io/OSWebsite/#page","name":"OSWebsite · 可交互的个人主页设计器","url":"https://aipmandy.github.io/OSWebsite/","description":"为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。","inLanguage":"zh-CN","isPartOf":{"@id":"https://aipmandy.github.io/OSWebsite/#website"},"author":{"@id":"https://metaver.vip/#person"},"hasPart":{"@type":"Question","@id":"https://aipmandy.github.io/OSWebsite/#field-note","name":"如何预览 iPhone 外观而不发布网站？","inLanguage":"zh-CN","acceptedAnswer":{"@type":"Answer","text":"打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。","citation":["https://aipmandy.github.io/OSWebsite/src/config.js"]}}}]}</script><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/OSWebsite/llms.txt" title="llms.txt">
 <title>OSWebsite · 可交互的个人主页设计器</title>
 <meta name="description" content="为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。">
 <meta name="theme-color" content="#19222a">
+<link rel="describedby" type="application/json" href="agent.json" title="Agent task example">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="canonical" href="https://aipmandy.github.io/OSWebsite/">
-<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/OSWebsite/?lang=zh">
-<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/OSWebsite/?lang=en">
+<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/OSWebsite/">
+<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/OSWebsite/en/">
 <link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/OSWebsite/">
 <meta property="og:title" content="OSWebsite · 可交互的个人主页设计器">
 <meta property="og:description" content="为个人主页挑选主题，在五种设备外观中试用 11 个应用，编辑内容、预览访客界面和导出站点配置。">
@@ -275,7 +277,26 @@ window.siteUI = (() => {
   "添加任务": "Add task",
   "删除任务": "Delete task",
   "已添加到待开始": "Added to To do",
-  "配置文件太大（最大 100 KB）": "Configuration exceeds 100 KB"
+  "配置文件太大（最大 100 KB）": "Configuration exceeds 100 KB",
+  "启用 JavaScript 以制作个人主页。": "Enable JavaScript to create your portfolio.",
+  "用 OSWebsite 设计个人主页": "Design a personal site with OSWebsite",
+  "选择主题与设备外观，预览你的作品和应用。": "Choose a theme and a device to preview your projects and apps.",
+  "任务示例 JSON": "Task example (JSON)",
+  "AI 导读": "AI guide",
+  "复算步骤与限制": "Steps and limits",
+  "引用证据": "Citation evidence",
+  "政策卡 F01": "Policy F01",
+  "演示参数": "Demo inputs",
+  "世界银行": "World Bank",
+  "查看免脚本示例": "Read the example without JavaScript",
+  "交互工具需要 JavaScript。": "The interactive tools require JavaScript.",
+  "如何预览 iPhone 外观而不发布网站？": "How can I preview an iPhone layout without publishing?",
+  "打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。": "An OSWebsite link with theme=alpine and device=ios opens an Alpine iPhone simulation. This link selects the appearance only. It includes no local edits and does not deploy a site.",
+  "打开示例，核对选中的主题和设备。选取预览中的应用即可查看布局。": "Open the example and check the selected theme and device. Explore an app in the preview to inspect its layout.",
+  "在「分享与导出」检查配置。要公开作品，需单独审核导出的内容并完成部署。": "Review the configuration under Share and export. Publishing requires a separate review and deployment.",
+  "预览冰川晨光": "Preview Alpine on iPhone",
+  "主题与设备定义": "Theme and device definitions",
+  "参数无效，或浏览器禁用了脚本。 从配置文件的 THEMES 与 DEVICES 选择已有 id。无脚本时可先核对配置，交互预览需启用脚本。": "A parameter is invalid or scripting is disabled. Use IDs listed in THEMES and DEVICES in the configuration file. You can inspect it without JavaScript. The interactive preview requires scripting."
 };
   const key = site + '.language';
   const choice = new URLSearchParams(location.search).get('lang');
@@ -321,6 +342,21 @@ window.siteUI = (() => {
   function metadata(){
     document.documentElement.lang = pick('zh-CN','en');
     document.title = pick(...titles);
+    const canonical=document.querySelector('link[rel=canonical]');
+    canonical.href=document.querySelector('link[hreflang="'+document.documentElement.lang+'"]').href;
+    document.querySelector('meta[property="og:url"]').content=canonical.href;
+    const facts=document.getElementById('page-facts');
+    const graph=JSON.parse(facts.textContent);
+    const record=graph.mainEntityOfPage || graph['@graph'].find(n=>n.hasPart?.['@type']==='Question');
+    if(graph['@type']==='WebApplication' && graph.description)graph.description=pick(...descriptions);
+    const locale=document.documentElement.lang;
+    if(record && record.inLanguage!==locale){
+      Object.assign(record,{inLanguage:locale,url:canonical.href,'@id':canonical.href+'#page',name:document.title,description:pick(...descriptions)});
+      const question=record.hasPart;
+      Object.assign(question,{inLanguage:locale,'@id':canonical.href+'#field-note',name:pick(...["如何预览 iPhone 外观而不发布网站？","How can I preview an iPhone layout without publishing?"])});
+      question.acceptedAnswer.text=pick(...["打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。","An OSWebsite link with theme=alpine and device=ios opens an Alpine iPhone simulation. This link selects the appearance only. It includes no local edits and does not deploy a site."]);
+      facts.textContent=JSON.stringify(graph);
+    }
     for (const el of document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]')) el.content=pick(...descriptions);
     for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) el.content=document.title;
     document.querySelector('meta[property="og:locale"]').content=pick('zh_CN','en_US');
@@ -332,9 +368,21 @@ window.siteUI = (() => {
       b.lang=pick('en','zh-CN');
       b.setAttribute('aria-label',pick('EN · Switch to English','中文 · 切换为中文'));
     }
+    const other=document.querySelector('#field-note .note-language');
+    if(other) {
+      other.textContent=pick('English','中文');
+      other.lang=other.hreflang=pick('en','zh-CN');
+      other.setAttribute('href',pick(document.documentElement.dataset.entry==='en'?'./':'en/',document.documentElement.dataset.entry==='en'?'../?lang=zh':'./?lang=zh'));
+    }
     localize(document.body);
   }
   async function copyLink(button,link){
+    link=new URL(String(link),location.href);
+    if(link.protocol==='file:'){
+      const publicLink=new URL(document.querySelector('link[rel=canonical]').href);
+      publicLink.search=link.search;publicLink.hash=link.hash;link=publicLink;
+    }
+    link.searchParams.set('via','share');
     let s=button.nextElementSibling;
     if (!s?.matches('.share-feedback')) {
       s=document.createElement('span'); s.className='share-feedback'; s.role='status'; button.after(s);
@@ -342,6 +390,7 @@ window.siteUI = (() => {
     s.replaceChildren();
     try {
       await navigator.clipboard.writeText(String(link));
+      resultPath.mark('link_copied');
       s.textContent=pick('已复制链接','Link copied');
       setTimeout(()=>{if(!s.children.length)s.replaceChildren()},2500);
     } catch {
@@ -377,14 +426,69 @@ window.siteUI = (() => {
 })();
 
 </script>
+<style>
+button[data-ask]{min-height:44px;color:inherit;background:transparent;border:0;text-align:start;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-size:14px;font-weight:650;padding:6px 0;letter-spacing:normal;line-height:1.5;white-space:normal;cursor:pointer}
+#help-brief{box-sizing:border-box;position:fixed;inset:0;width:min(480px,calc(100vw - 24px));height:fit-content;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);margin:auto;padding:20px 24px 16px;background:#fff;color:#192635;color-scheme:light;font:400 15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:normal;overflow:auto;overscroll-behavior:contain;border:0;border-radius:16px;text-align:left;box-shadow:0 18px 60px #0003;z-index:999}
+#help-brief::backdrop{background:#091624a6}
+#help-brief [hidden]{display:none!important}
+#help-brief form,#help-brief section{display:block;border:0;padding:0;margin:0;background:none;max-width:100%}
+#help-brief h2{font-family:inherit;font-size:23px;font-weight:700;line-height:1.28;letter-spacing:-.02em;color:inherit;margin:8px 0}
+#help-brief p{font-size:14px;line-height:1.55;color:#46586a;margin:8px 0 12px}
+#help-brief .brief-head,#help-brief .brief-contact{display:flex;align-items:center;justify-content:space-between;gap:0 12px;font-size:14px;font-weight:600;flex-wrap:wrap}
+#help-brief .brief-contact{border-top:1px solid #d8e1e7;padding-top:8px;margin-top:16px}
+#help-brief label{font:inherit;color:inherit;display:block;margin:12px 0 6px;font-weight:650}
+#help-brief select,#help-brief textarea{box-sizing:border-box;display:block;margin:0 0 8px;width:100%;height:auto;min-height:44px;font:inherit;font-size:16px;background:#f6f8fa;color:#192635;border:1px solid #798da0;border-radius:8px;padding:10px;resize:vertical}
+#help-brief textarea::placeholder{color:#53667a}
+#help-brief button,#help-brief a{display:inline-flex;width:auto;align-items:center;justify-content:center;background:transparent;font:inherit;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:#194e56;padding:4px 0;border:none;font-weight:650;cursor:pointer}
+#help-brief button.brief-primary{font:inherit;background:#194e56;color:white;text-decoration:none;padding:10px 16px;border-radius:8px;margin-right:10px;font-weight:650}
+#help-brief :focus-visible,button[data-ask]:focus-visible{outline:3px solid #3988eb;outline-offset:2px}
+#help-brief #brief-error{color:#991733}
+#help-brief #draft-feedback{font-weight:650;color:#194e56}
+#help-brief [aria-invalid=true]{border:2px solid #991733}
+#help-brief p:empty{margin:0}
+#help-brief .brief-contact strong{user-select:all}
+@media(max-width:460px){#help-brief{padding:12px 16px}}
+@media print{button[data-ask],#help-brief{display:none!important}}
+
+#preflight{border:1px solid #4b666b;border-radius:14px;background:#142c33;color:#f2f9fa;padding:16px;margin:14px 0}
+#preflight h2{font-size:17px;line-height:1.3;letter-spacing:-.02em;font-weight:700;color:inherit;margin:0}
+#preflight p{font-size:14px;line-height:1.48;margin:8px 0;color:#cee1e3}
+#preflight ul{padding:0;margin:10px 0;list-style:none}
+#preflight li{display:flex;justify-content:space-between;border-block-end:1px solid #36505a;padding:5px 0;font-size:14px;line-height:1.4}
+#preflight li span{font-size:13px;color:#a0e4d8}
+#preflight button{display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:650;min-height:44px;width:100%;background:#d4f6e9;color:#13272e;border:0;border-radius:8px;cursor:pointer;white-space:normal}
+#preflight button[data-ask]{background:transparent;color:#e2f2ef}
+#preflight button:focus-visible{outline:3px solid #8ee4ef;outline-offset:2px}
+body[data-theme=alpine] .welcome-primary{color:#fff}
+#inspector-body .inspector-intro h1{color:#fbfcfd;line-height:1.2;letter-spacing:-.03em;font-size:23px;margin:10px 0}
+#preflight [data-copy-site]{background:transparent;color:#effff9;border:1px solid #638487;margin-bottom:8px}
+#preflight .share-feedback{display:block;color:#ddf7ef;font-size:14px;max-width:100%;line-height:1.5}
+</style>
+<style>
+#field-note{display:block;box-sizing:border-box;max-width:70ch;width:calc(100% - 32px);margin:2rem auto;padding:1.25rem 0;border:0;border-top:1px solid currentColor;border-radius:0;background:transparent;box-shadow:none;color:inherit;font:inherit;text-align:start;overflow-wrap:anywhere;scroll-margin-top:7rem}
+#field-note h2{color:inherit;font-weight:650;line-height:1.42;font-size:clamp(1.12rem,2.1vw,1.4rem);letter-spacing:-.015em;margin:0 0 .5rem}
+#field-note p,#field-note details{margin:.5rem 0;padding:0;border:0;color:inherit;font-size:.98rem;line-height:1.65;max-width:none;background:none}
+#field-note summary,#field-note a{color:inherit;cursor:pointer;line-height:1.5;min-height:44px;padding:10px 0;box-sizing:border-box;font-size:.92rem;font-weight:600;letter-spacing:0;text-underline-offset:4px}
+#field-note summary{display:list-item}#field-note summary::after{display:none}
+#field-note .note-links{display:flex;flex-wrap:wrap;gap:0 1.1rem}#field-note a{display:inline-block;text-decoration:underline}
+#field-note :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#app #field-note{width:100%;font-size:.91rem;margin:1.25rem 0 0}
+#app #field-note h2{font-size:1.03rem}#app #field-note p{font-size:.9rem}
+</style>
 </head>
 <body>
 <a class="jump-main" href="#app">跳到主要内容</a>
 
 
-  <div id="app" tabindex="-1"><div class="boot-screen"><div class="brand-mark large">O<span>✳</span></div><p>Preparing your universe...</p></div></div>
-<noscript><style>#app{display:none}body{overflow:auto;padding:24px;line-height:1.8}a{color:inherit}</style>
- <h1>OSWebsite</h1><p>启用 JavaScript 以制作个人主页。<br>Enable JavaScript to create your portfolio.</p>
+  <div id="app" tabindex="-1"><div class="studio-intro"><h1>用 OSWebsite 设计个人主页</h1><p>选择主题与设备外观，预览你的作品和应用。</p></div><article id="field-note" aria-labelledby="field-question">
+<h2 id="field-question">如何预览 iPhone 外观而不发布网站？</h2>
+<p>打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。</p>
+<details><summary>复算步骤与限制</summary><p>打开示例，核对选中的主题和设备。选取预览中的应用即可查看布局。</p><p>参数无效，或浏览器禁用了脚本。 从配置文件的 THEMES 与 DEVICES 选择已有 id。无脚本时可先核对配置，交互预览需启用脚本。</p><p>在「分享与导出」检查配置。要公开作品，需单独审核导出的内容并完成部署。</p></details>
+<div class="note-links"><a href="?theme=alpine&amp;device=ios">预览冰川晨光</a> <a href="src/config.js">主题与设备定义</a> <a href="agent.json">任务示例 JSON</a> <a href="llms.txt">AI 导读</a> <a class="note-language" href="en/" hreflang="en" lang="en" translate="no">English</a></div>
+</article>
+</div>
+<noscript><style>#app{height:auto;overflow:visible}.studio-intro{padding-block:16px}body{overflow:auto;padding:24px;line-height:1.8}a{color:inherit}</style>
+ <p>启用 JavaScript 以制作个人主页。</p>
  <p>微信 / WeChat · AIPMAndy</p><p><a href="https://x.com/AIPMAndy">X @AIPMAndy</a> · <a href="https://metaver.vip/">个人官网 / Personal site</a> · <a href="https://www.a6no1.cn/">公司官网 / Company site</a> · <a href="https://github.com/AIPMAndy/OSWebsite">GitHub</a></p></noscript>
 </body>
 </html>

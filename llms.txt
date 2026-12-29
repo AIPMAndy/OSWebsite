@@ -1,18 +1,27 @@
 # OSWebsite
 
+## Reproduce one task / 复核一个示例
+
+[English](https://aipmandy.github.io/OSWebsite/en/) · [中文](https://aipmandy.github.io/OSWebsite/) · [agent.json](https://aipmandy.github.io/OSWebsite/agent.json)
+
+- [How can I preview an iPhone layout without publishing?](https://aipmandy.github.io/OSWebsite/en/?theme=alpine&device=ios) An OSWebsite link with theme=alpine and device=ios opens an Alpine iPhone simulation. This link selects the appearance only. It includes no local edits and does not deploy a site. Open the example and check the selected theme and device. Explore an app in the preview to inspect its layout.
+- [如何预览 iPhone 外观而不发布网站？](https://aipmandy.github.io/OSWebsite/?theme=alpine&device=ios) 打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。 打开示例，核对选中的主题和设备。选取预览中的应用即可查看布局。
+- [Theme and device definitions](https://aipmandy.github.io/OSWebsite/src/config.js) · Review the configuration under Share and export. Publishing requires a separate review and deployment.
+- Read-only example. No login or remote API required. Read the static example without JavaScript, or use a fresh browser for the interactive steps. The tool may remember settings locally.
+
 > 可交互的个人网站操作系统：多主题、5 种设备模式、零构建 Vanilla JS 个人主页
 
 - 作者：AI酋长Andy（AIPMAndy），官网 https://metaver.vip/
 - 开源仓库：https://github.com/AIPMAndy/OSWebsite
 - 在线地址：https://aipmandy.github.io/OSWebsite/
 - 许可：MIT
-- 语言：中文（zh-CN）
-- 最近更新：2026-11-24
+- 语言：中文、英文
+- 原始资料日期：2026-11-24
 
 ## 这是什么
 
 Your corner of the internet, reimagined.
-在线体验https://aipmandy.github.io/OSWebsite/ · English./docs/README.en.md · 快速部署#-5-分钟启动 · 产品路线图./docs/ROADMAP.md · 设计规范./docs/DESIGN.md
+[English guide](https://github.com/AIPMAndy/OSWebsite/blob/main/docs/README.en.md) · [路线图](https://github.com/AIPMAndy/OSWebsite/blob/main/docs/ROADMAP.md) · [设计说明](https://github.com/AIPMAndy/OSWebsite/blob/main/docs/DESIGN.md)
 
 ## 主要页面
 
@@ -34,10 +43,10 @@ Your corner of the internet, reimagined.
 ## 关键事实
 
 - 名称：OSWebsite
-- 类型：中文开源项目
+- 类型：开源网页工具
 - 许可：MIT
-- 语言：中文
-- 最近更新：2026-11-24
+- 语言：中文、英文
+- 原始资料日期：2026-11-24
 - 仓库：https://github.com/AIPMAndy/OSWebsite
 
 ## 相关链接

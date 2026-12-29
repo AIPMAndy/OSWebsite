@@ -12,6 +12,14 @@
 
 </div>
 
+## 可复核示例 · Reproducible example
+
+[English](https://aipmandy.github.io/OSWebsite/en/) · [中文](https://aipmandy.github.io/OSWebsite/) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
+
+如何预览 iPhone 外观而不发布网站？ 打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。
+
+How can I preview an iPhone layout without publishing? An OSWebsite link with theme=alpine and device=ios opens an Alpine iPhone simulation. This link selects the appearance only. It includes no local edits and does not deploy a site. [Try the example](https://aipmandy.github.io/OSWebsite/en/?theme=alpine&device=ios).
+
 <!-- andy-geo:start -->
 ## 一句话简介
 

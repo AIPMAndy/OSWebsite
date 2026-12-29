@@ -2,7 +2,7 @@
 
 An original, dependency-free interactive website OS for creators, developers, and teams.
 
-[Live demo](https://aipmandy.github.io/OSWebsite/)
+[English studio](https://aipmandy.github.io/OSWebsite/en/) · [Alpine iPhone preview](https://aipmandy.github.io/OSWebsite/en/?theme=alpine&device=ios) · [Read-only example](../agent.json)
 
 ## What works today
 

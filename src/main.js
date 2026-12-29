@@ -2,6 +2,7 @@ import {SITE, THEMES, DEVICES, APPS} from './config.js';
 import {getAppContent, titleForApp, projectResults} from './apps.js';
 import {$,$$,icon,escapeHTML as e,safeURL,readJSON,saveJSON,downloadText,clock,dateText} from './utils.js';
 
+const usageNote = document.getElementById('field-note');
 const url = new URL(location.href);
 const saved = readJSON('preferences',{});
 const defaults = {theme:'solstice',device:window.innerWidth<680?'ios':'mac',motion:true,widgets:true};
@@ -57,6 +58,145 @@ function viewerHTML(){return `<main class="viewer-stage" id="stage"><div class="
 
 function inspectorThemeCards(){return `<div class="theme-grid">${THEMES.map(t=>`<button data-theme="${t.id}" class="theme-choice ${state.theme===t.id?'selected':''}" aria-pressed="${state.theme===t.id}"><span class="theme-preview" style="background:${t.preview}"><i></i></span><span class="theme-choice-name">${e(t.cn)}</span><small>${e(t.name)}</small>${state.theme===t.id?`<span class="theme-check">${icon('check',12)}</span>`:''}</button>`).join('')}</div>`;}
 function inspectorDeviceCards(){return `<div class="inspector-device-list">${DEVICES.map(d=>`<button data-device="${d.id}" class="${state.device===d.id?'selected':''}">${icon(d.icon,18)} <span>${e(d.name)}</span><small>${d.width}×${d.height}</small>${state.device===d.id?icon('check',15):''}</button>`).join('')}</div>`;}
+// Optional follow-up for the standalone web edition. No network submission or payment.
+(() => {
+  const product = "OSWebsite";
+  const [headline, scope, example] = [["优化个人主页定位", "Plan your portfolio"], ["和 Andy 讨论个人品牌定位、作品取舍与咨询入口。", "Discuss positioning, project selection and contact options with Andy."], ["例如，给招聘方看项目，如何说明我的具体贡献？", "How can recruiters see my contribution to each project?"]];
+  const T = pair => siteUI.pick(...pair);
+  const incoming = new URL(location.href).searchParams;
+  const source = incoming.get('via') === 'share' ? 'share' :
+    incoming.has('utm_source') ? 'campaign' : document.referrer ? 'referral' : 'direct';
+  // No identifiers, query strings or user input. Count the first event of each kind per visit.
+  const seen = new Set();
+  function mark(event) {
+    if (seen.has(event)) return;
+    seen.add(event);
+    const key = product + '.journey.v1';
+    try {
+      const counts = JSON.parse(sessionStorage.getItem(key) || '{}');
+      const bucket = counts[source] || {};
+      bucket[event] = (Number(bucket[event]) || 0) + 1;
+      counts[source] = bucket;
+      sessionStorage.setItem(key,JSON.stringify(counts));
+    } catch { /* Optional, including when storage is unavailable. */ }
+    window.dispatchEvent?.(new CustomEvent('journey',{detail:{product,source,event}}));
+  }
+  mark('open');
+  function openBrief() {
+    if (document.querySelector('#help-brief')) return;
+    mark('brief_open');
+    const dialog = document.createElement('dialog');
+    dialog.id = 'help-brief';
+    dialog.setAttribute('aria-labelledby','brief-title');
+    const tr = siteUI.pick;
+    dialog.innerHTML = `<div class="brief-head"><span>${product} · Andy</span>
+    <button type="button" id="brief-close">${tr('关闭','Close')}</button></div>
+    <h2 id="brief-title">${T(headline)}</h2>
+    <p>${T(scope)} ${tr('范围与费用由双方确认。','Agree on scope and fees with Andy.')}</p>
+    <form id="draft-form" novalidate autocomplete="off">
+     <label for="draft-goal">${tr('为谁做，想解决什么问题？','Who is this for and what needs to change?')}</label>
+     <textarea id="draft-goal" maxlength="280" rows="3" required placeholder="${T(example)}" aria-describedby="brief-error privacy-note"></textarea>
+     <label for="draft-when">${tr('预计何时开始？','When would you like to start?')}</label>
+     <select id="draft-when" required aria-describedby="brief-error">
+       <option value="">${tr('选择时间','Choose a timeframe')}</option>
+       <option>${tr('一周内','Within a week')}</option><option>${tr('一个月内','Within a month')}</option><option>${tr('一个季度内','Within a quarter')}</option>
+     </select>
+     <p id="privacy-note">${tr('仅在此页起草，不会发送或保存。请勿填写敏感信息。','Local draft only. Nothing is saved or sent. Omit private details.')}</p>
+     <p id="brief-error" role="alert"></p>
+     <button type="submit" class="brief-primary">${tr('生成咨询草稿','Prepare draft')}</button>
+    </form>
+    <section id="brief-ready" hidden>
+      <label for="draft-result">${tr('咨询草稿 · 待你发送','Draft · send it yourself')}</label>
+      <textarea id="draft-result" readonly rows="5" dir="auto"></textarea>
+      <button class="brief-primary" id="draft-copy" type="button">${tr('复制草稿','Copy draft')}</button>
+      <button id="draft-edit" type="button">${tr('返回修改','Edit')}</button>
+    </section>
+    <div class="brief-contact"><span>${tr('微信','WeChat')} <strong>AIPMAndy</strong></span>
+      <button type="button" id="draft-id">${tr('复制微信号','Copy WeChat ID')}</button>
+      <a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">${tr('查看 Andy 的服务 ↗','Andy’s services ↗')}</a></div>
+    <p role="status" id="draft-feedback"></p>`;
+    const qs = id => dialog.querySelector('#'+id);
+    const form=qs('draft-form'), ready=qs('brief-ready'), goal=qs('draft-goal'), when=qs('draft-when');
+    const output=qs('draft-result'), feedback=qs('draft-feedback'), error=qs('brief-error');
+    const clear=()=>{ [goal,when].forEach(el=>el.removeAttribute('aria-invalid')); error.textContent='';feedback.textContent=''; };
+    form.oninput=clear;
+    form.onsubmit=e=>{
+      e.preventDefault();clear();
+      const invalid=goal.value.trim().replace(/\s+/g,'').length<8 ? goal : !when.value ? when : null;
+      if(invalid){
+        error.textContent=invalid===goal?tr('请用至少 8 个字说明对象和问题。','Describe your audience and goal in at least 8 characters.'):tr('请先选择开始时间。','Choose a start time.');
+        invalid.setAttribute('aria-invalid','true');invalid.focus();return;
+      }
+      output.value=[product+' · '+T(headline),goal.value.trim(),tr('预计开始 · ','Start · ')+when.value,
+        tr('请确认能否协助、交付范围与费用。','Could you confirm availability, deliverables and fees?')].join('\n');
+      form.hidden=true;ready.hidden=false;output.focus();mark('draft_ready');
+    };
+    async function copy(el, text, done, event){
+      try {await navigator.clipboard.writeText(text);feedback.textContent=done;mark(event);}
+      catch {
+        feedback.textContent=tr('请手动选择并复制。','Select and copy manually.');
+        if (el===output) {el.focus();el.select();}
+        else {const range=document.createRange();range.selectNodeContents(el);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);}
+      }
+    }
+    qs('draft-copy').onclick=()=>copy(output,output.value,tr('已复制，需自行发送给 Andy。','Draft copied. Send it to Andy yourself.'),'draft_copied');
+    qs('draft-id').onclick=()=>copy(dialog.querySelector('.brief-contact strong'),'AIPMAndy',tr('已复制微信号 AIPMAndy','WeChat ID copied · AIPMAndy'),'id_copied');
+    qs('draft-edit').onclick=()=>{clear();ready.hidden=true;form.hidden=false;goal.focus();};
+    qs('brief-close').onclick=()=>dialog.close();
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);dialog.showModal();qs('brief-close').focus();
+  }
+  document.addEventListener('click',e=>{ if(e.target.closest('[data-ask]'))openBrief(); });
+  window.resultPath={mark};
+})();
+
+const cardFields=['brand','role','tagline'];
+function cardComplete(){
+ return cardFields.every(k=>String(state.site[k]||'').trim()&&state.site[k]!==SITE[k]);
+}
+function preflight(){
+ const t=studioText;
+ const complete=cardComplete();
+ const fields=cardFields.map((k,i)=>{
+  const edited=String(state.site[k]||'').trim()&&state.site[k]!==SITE[k];
+  const label=[t('品牌名称','Name'),t('身份介绍','Role'),t('一句话主张','Tagline')][i];
+  return `<li>${label}<span>${edited?t('已替换 ✓','Updated ✓'):t('待填写','Edit')}</span></li>`;
+ }).join('');
+ return `<div id="preflight">
+  <h2>${t('导出一张离线名片','Export an offline profile')}</h2>
+  <ul>${fields}</ul>
+  <button type="button" data-copy-site>${icon('copy',16)} ${t('复制公开主题链接','Copy public theme link')}</button>
+  <p>${complete?t('文件仅包含上面三项和主题。发送前请先打开检查。','The file includes these fields and the theme. Review it before sharing.'):t('替换三项示例文字后即可导出。预览链接仍只分享主题。','Replace all three sample fields to export. The preview link only shares the theme.')}</p>
+  ${complete?`<button type="button" id="profile-download">${icon('download',16)} ${t('下载名片 HTML','Download profile HTML')}</button>`:`<button type="button" data-panel="content">${t('编辑我的内容','Edit my content')} →</button>`}
+  <button type="button" data-ask>${t('和 Andy 讨论主页定位','Discuss positioning with Andy')} ↗</button>
+ </div>`;
+}
+function downloadProfile(){
+ if(!cardComplete())return;
+ const theme=THEMES.find(t=>t.id===state.theme)||THEMES[0];
+ const [name,role,tagline]=cardFields.map(k=>e(state.site[k]));
+ const root=location.protocol==='file:'?'https://aipmandy.github.io/OSWebsite/':location.origin+location.pathname;
+ const again=e(root+'?theme='+encodeURIComponent(theme.id)+'&via=share');
+ // This is a static, script-free document. Never include notes, saved tasks or imported links.
+ const html=`<!doctype html><html lang="${studioText('zh-CN','en')}"><head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+ <title>${name}</title><style>
+ body{margin:0;min-height:100vh;display:grid;place-items:center;background:${theme.preview};font:18px/1.55 system-ui,sans-serif;color:#182939}
+ main{box-sizing:border-box;padding:clamp(24px,6vw,64px);margin:20px;border-radius:24px;max-width:min(620px,calc(100vw - 40px));background:#fff;overflow-wrap:anywhere}
+ h1{font:600 clamp(32px,6vw,64px)/1.1 Georgia,serif;margin:.4em 0}small{font-weight:650}p{white-space:pre-wrap}
+ a{display:inline-flex;align-items:center;min-height:44px;color:#165267;font-size:15px}
+ </style></head><body><main><small>${role}</small><h1>${name}</h1><p>${tagline}</p>
+ <a href="${again}">${studioText('用 OSWebsite 制作你的名片','Make your own with OSWebsite')} ↗</a></main></body></html>`;
+ downloadText('OSWebsite-profile.html',html,'text/html;charset=utf-8');
+ resultPath.mark('profile_export');
+ toast(studioText('已生成离线名片，未发布','Profile prepared locally. Nothing published.'));
+}
+document.addEventListener('click',ev=>{
+ if(ev.target.closest('#profile-download'))downloadProfile();
+ if(ev.target.closest('#preflight [data-panel]'))requestAnimationFrame(()=>$('#site-form input')?.focus());
+});
+
 function inspectorHTML(){const section=(title,description,inner)=>`<section class="inspector-section"><div class="inspector-section-header"><h2>${title}</h2>${description?`<small>${description}</small>`:''}</div>${inner}</section>`;
 if(state.panel==='overview')return `
  <div class="builder"><small>OSWebsite　/　STUDIO</small><h1>设计你的 <br>个人主页</h1><p>选一套主题，换上自己的名字。预览里的应用都可以打开。</p></div>
@@ -68,8 +208,9 @@ if(state.panel==='overview')return `
 if(state.panel==='appearance')return `${section('主题引擎','05 DISTINCT WORLDS',inspectorThemeCards())}${section('设备模拟','MULTI-DEVICE',inspectorDeviceCards())}${section('动态与桌面','PREFERENCES',`<label class="inspector-toggle"><span><strong>动态效果</strong><small>流畅过渡与微动效</small></span><input type="checkbox" data-setting="motion" ${state.motion?'checked':''}><i></i></label><label class="inspector-toggle"><span><strong>桌面小组件</strong><small>时间及项目卡片</small></span><input type="checkbox" data-setting="widgets" ${state.widgets?'checked':''}><i></i></label>`)}`;
 if(state.panel==='apps')return `<div class="inspector-intro compact"><span class="intro-cube">${icon('grid',22)}</span><strong>App Library</strong><p>11 个可交互应用，一套网站内容。</p></div><div class="inspector-app-list">${APPS.map(a=>`<button data-open="${a.id}">${appIcon(a,21)}<span><strong>${a.name}</strong><small>${a.description}</small></span>${icon('arrow',15)}</button>`).join('')}</div>`;
 if(state.panel==='content')return `<div class="inspector-intro compact"><span class="intro-cube">${icon('note',22)}</span><strong>站点内容</strong><p>保存后更新本机预览。你也可以导出 JSON，继续编辑。</p></div><form id="site-form" class="site-edit-form"><label>品牌名称<input name="brand" maxlength="64" value="${e(state.site.brand)}"></label><label>短名称<input name="shortName" maxlength="32" value="${e(state.site.shortName)}"></label><label>身份介绍<input name="role" maxlength="100" value="${e(state.site.role)}"></label><label>一句话主张<textarea name="tagline" maxlength="180" rows="3">${e(state.site.tagline)}</textarea></label><button type="submit" class="primary-btn">${icon('check',16)} 保存并预览</button></form><div class="inspector-button-list"><button data-export-config>${icon('download',17)} 导出当前配置</button><button data-import-config>${icon('upload',17)} 导入 JSON 配置</button><input type="file" id="config-file-input" accept="application/json,.json" hidden></div><p class="inspector-caution">本地修改不会写入 Git 仓库。正式发布时请更新 <code>src/config.js</code>。</p>`;
-return `<div class="inspector-intro compact"><span class="intro-cube">${icon('globe',22)}</span><strong>Ship it to the world.</strong><p>预览链接只分享主题。本机编辑的内容需要先导出配置并更新网站。</p></div><div class="deploy-steps"><div><span>01</span><strong>修改配置</strong><p>编辑 <code>src/config.js</code>，填入自己的品牌、链接和作品。</p></div><div><span>02</span><strong>提交 GitHub</strong><p>推送项目目录，然后开启 GitHub Pages，或连接 Vercel / Netlify。</p></div><div><span>03</span><strong>使用访客地址</strong><p>在网站 URL 后加 <code>?mode=site</code>，获得完整的作品集体验。</p></div></div><div class="inspector-button-list"><button data-copy-site>${icon('copy',16)} 复制访客预览地址</button><button data-mode="site">${icon('eye',16)} 打开访客预览</button><button data-export-config>${icon('download',16)} 下载站点配置</button></div>`;}
+return `<div class="inspector-intro compact"><span class="intro-cube">${icon('globe',22)}</span><h1>${studioText("分享与导出","Share and export")}</h1><p>预览链接只分享主题。本机编辑的内容需要先导出配置并更新网站。</p></div>${preflight()}<div class="deploy-steps"><div><span>01</span><strong>修改配置</strong><p>编辑 <code>src/config.js</code>，填入自己的品牌、链接和作品。</p></div><div><span>02</span><strong>提交 GitHub</strong><p>推送项目目录，然后开启 GitHub Pages，或连接 Vercel / Netlify。</p></div><div><span>03</span><strong>使用访客地址</strong><p>在网站 URL 后加 <code>?mode=site</code>，获得完整的作品集体验。</p></div></div><div class="inspector-button-list"><button data-mode="site">${icon('eye',16)} 打开访客预览</button><button data-export-config>${icon('download',16)} 下载站点配置</button></div>`;}
 function updateInspector(){const target=$('#inspector-body');if(target)target.innerHTML=inspectorHTML();
+ if(target && state.panel==='overview' && usageNote)target.append(usageNote);
  const editor=$('.editor');if(editor)editor.dataset.view=state.panel;
  $$('.editor-top [data-panel]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.panel===state.panel)));
  if(target)window.siteUI?.localize(target);}
@@ -79,13 +220,13 @@ function renderSystem(){const host=$('#device-host');if(!host)return;const d=dev
 function renderDesktop(){return `<div class="wallpaper"><div class="wallpaper-orb wallpaper-orb-one"></div><div class="wallpaper-orb wallpaper-orb-two"></div><div class="wallpaper-grid"></div><div class="wallpaper-noise"></div></div>
 <header class="os-menubar"><div class="os-menu-left"><button class="os-menu-brand" aria-label="关于我" data-open="about"><span aria-hidden="true">✳</span></button><strong>${state.device==='windows'?'OSWebsite':e(state.site.shortName)+' OS'}</strong><button data-palette-trigger>文件</button><button data-open="projects">项目</button><button data-open="gallery">画廊</button><button data-open="settings">偏好设置</button></div><div class="os-menu-right"><span class="os-top-label">${icon('wifi',15)} ${icon('battery',18)}</span><span class="os-status-dot"></span><span data-clock>${clock()}</span></div></header>
 <div class="desktop-icons">${['files','projects','about','gallery'].map(id=>{const a=appById(id);return `<button class="desktop-icon" data-open="${id}">${appIcon(a,27)}<span>${e(a.name)}</span></button>`;}).join('')}</div>
-<div class="desktop-content"><div class="desk-welcome"><div class="welcome-deco"><span>✳</span><small>EST. 2017</small></div><div class="welcome-eyebrow"><i></i> OPEN TO NEW IDEAS <span> / 01</span></div><span class="welcome-overline">HELLO, WORLD. I'M</span><h1>${e(state.site.shortName)}<span class="welcome-period">.</span></h1><p class="welcome-tagline">${e(state.site.tagline)}</p><div class="welcome-actions"><button class="welcome-primary" data-open="projects">探索项目 ${icon('arrow',17)}</button><button class="welcome-secondary" data-open="about">关于我 ${icon('external',15)}</button></div><div class="welcome-bottom"><span class="tiny-spacer">✳</span><span>BUILD / EXPLORE / SHARE</span><span>SCROLL INSIDE TO EXPLORE →</span></div></div>
+<div class="desktop-content"><div class="desk-welcome"><div class="welcome-deco"><span>✳</span><small>EST. 2017</small></div><div class="welcome-eyebrow"><i></i> OPEN TO NEW IDEAS <span> / 01</span></div><span class="welcome-overline">HELLO, WORLD. I'M</span><${state.mode==="studio"?"h2":"h1"}>${e(state.site.shortName)}<span class="welcome-period">.</span></${state.mode==="studio"?"h2":"h1"}><p class="welcome-tagline">${e(state.site.tagline)}</p><div class="welcome-actions"><button class="welcome-primary" data-open="projects">探索项目 ${icon('arrow',17)}</button><button class="welcome-secondary" data-open="about">关于我 ${icon('external',15)}</button></div><div class="welcome-bottom"><span class="tiny-spacer">✳</span><span>BUILD / EXPLORE / SHARE</span><span>SCROLL INSIDE TO EXPLORE →</span></div></div>
 ${state.widgets?`<aside class="desktop-widgets"><div class="widget-time"><span>${dateText()}</span><strong data-widget-time>${clock()}</strong><small>${e(state.site.role)}</small></div><button class="widget-feature" data-open="projects"><span class="widget-feature-label">FEATURED SPACE ${icon('arrow',15)}</span><div class="widget-feature-art"><span>OS / 01</span><b>Make<br>something<br>real.</b><span class="widget-feature-star">✳</span></div><span class="widget-feature-foot">项目展厅 <b>VIEW PROJECTS ↗</b></span></button><button class="widget-mini" data-open="notes">${icon('note',17)} <span>有新想法？写下来。</span> ${icon('arrow',14)}</button></aside>`:''}
 </div>${desktopDock()}${state.device==='windows'?`<div class="windows-launcher" id="win-launcher" hidden><h3>Pinned apps</h3><div>${APPS.slice(0,8).map(a=>`<button data-open="${a.id}">${appIcon(a,22)}<span>${a.name}</span></button>`).join('')}</div></div>`:''}`;}
 function desktopDock(){const items=APPS.filter(a=>a.inDock);return `<nav class="os-dock" aria-label="常用应用">${state.device==='windows'?`<button class="dock-start" data-win-start title="开始菜单">${icon('grid',24)}</button>`:''}${items.map(a=>`<button class="dock-item" data-open="${a.id}" title="${a.name}">${appIcon(a,25)}<span class="dock-tooltip">${e(a.name)}</span>${state.windows.find(w=>w.id===a.id&&!w.minimized)?'<i class="dock-indicator"></i>':''}</button>`).join('')}<span class="dock-separator"></span><button class="dock-item dock-search" data-palette-trigger title="搜索应用">${icon('search',22)}<span class="dock-tooltip">快捷搜索</span></button></nav>`;}
 function renderPhone(){const d=deviceFor();const ios=state.device==='ios';const topApps=APPS.filter(a=>a.id!=='settings');return `<div class="wallpaper phone-wallpaper"><div class="wallpaper-orb wallpaper-orb-one"></div><div class="wallpaper-orb wallpaper-orb-two"></div><div class="wallpaper-grid"></div></div>
 <div class="phone-top-status"><b data-clock>${clock()}</b>${ios?'<span class="phone-dynamic-island"></span>':'<span class="phone-camera-dot"></span>'}<span class="phone-signals">${icon('wifi',15)}${icon('battery',18)}</span></div>
-<div class="phone-home"><div class="phone-headline"><span>WELCOME TO</span><h1>${e(state.site.shortName)}<span>.</span></h1><p>${e(state.site.tagline)}</p></div>
+<div class="phone-home"><div class="phone-headline"><span>WELCOME TO</span><${state.mode==="studio"?"h2":"h1"}>${e(state.site.shortName)}<span>.</span></${state.mode==="studio"?"h2":"h1"}><p>${e(state.site.tagline)}</p></div>
 ${state.widgets?`<div class="phone-widgets"><button class="phone-widget-large" data-open="about"><div><span>✳ &nbsp; MY WORLD</span><strong>Building<br>what's next<span>.</span></strong></div><small>关于我 ${icon('arrow',15)}</small><i class="phone-widget-glow"></i></button><button class="phone-widget-small" data-open="projects"><span>PROJECTS / ${String(state.site.projects.length).padStart(2,'0')}</span><strong>探索<br>更多可能</strong><small>${icon('arrow',15)}</small></button></div>`:''}
 <div class="phone-section-label"><span>APPS</span><span>ALL COLLECTIONS ↗</span></div><div class="phone-app-grid">${topApps.slice(0,ios?8:9).map(a=>`<button class="phone-app" data-open="${a.id}">${appIcon(a,26)}<span>${e(a.name)}</span></button>`).join('')}</div><div class="phone-page-dots"><i class="selected"></i><i></i><i></i></div></div>
 ${!ios?`<div class="android-search" data-palette-trigger>${icon('search',16)} <span>搜索应用和内容...</span> ${icon('sparkles',15)}</div>`:''}
@@ -159,7 +300,7 @@ function updateLayout(){const host=$('#device-host');const stage=$('#stage');con
  const scale=Math.min(1.2,(rect.width-padding*2)/frameW,(rect.height-padding*2)/frameH);state.scale=Math.max(.2,scale);
  host.style.width=d.width+'px';host.style.height=d.height+'px';host.style.transform=`scale(${state.scale})`;vp.style.width=d.width*state.scale+'px';vp.style.height=d.height*state.scale+'px';
  const label=$('#resolution-label');if(label)label.textContent=`${d.width} × ${d.height} · ${Math.round(state.scale*100)}%`;}
-function setTheme(theme){if(!THEMES.some(t=>t.id===theme))return;state.theme=theme;prefSave();renderApp();const chosen=THEMES.find(t=>t.id===theme);
+function setTheme(theme){if(!THEMES.some(t=>t.id===theme))return;resultPath.mark('activated');state.theme=theme;prefSave();renderApp();const chosen=THEMES.find(t=>t.id===theme);
  $('.theme-choice[data-theme="'+theme+'"]')?.focus({preventScroll:true});
  toast(studioText('已切换到 '+chosen.cn,chosen.name+' selected'));}
 function setDevice(device){if(!DEVICES.some(d=>d.id===device))return;state.device=device;state.windows=[];state.winCount=0;prefSave();renderApp();$('.device-tab[data-device="'+device+'"]')?.focus({preventScroll:true});toast(studioText('正在预览 ','Previewing ')+deviceFor().name);}
@@ -281,9 +422,10 @@ document.addEventListener('submit',event=>{
  const form=event.target;
  if(form.id==='terminal-form'){event.preventDefault();const input=form.elements.namedItem('command');onTerminalCommand(input.value);input.value='';input.focus();return;}
  if(form.id==='task-add-form'){event.preventDefault();const input=form.elements.namedItem('title');const title=input.value.trim();if(!title)return;state.tasks.push({id:'t'+Date.now().toString(36),title:title.slice(0,120),lane:'todo'});saveJSON('tasks',state.tasks);renderWindows();toast('已添加到待开始');return;}
- if(form.id==='site-form'){event.preventDefault();const formData=new FormData(form);const fields=['brand','shortName','role','tagline'];const next={...readJSON('site-custom',{})};fields.forEach(k=>next[k]=String(formData.get(k)||'').trim());saveJSON('site-custom',next);state.site={...SITE,...next};renderApp();state.panel='content';updateInspector();toast('品牌配置已保存');if(window.innerWidth<741)$('#stage')?.scrollIntoView({block:'center'});return;}
+ if(form.id==='site-form'){event.preventDefault();resultPath.mark('activated');const formData=new FormData(form);const fields=['brand','shortName','role','tagline'];const next={...readJSON('site-custom',{})};fields.forEach(k=>next[k]=String(formData.get(k)||'').trim());saveJSON('site-custom',next);state.site={...SITE,...next};renderApp();state.panel='content';updateInspector();toast('品牌配置已保存');if(window.innerWidth<741)$('#stage')?.scrollIntoView({block:'center'});return;}
 });
 document.addEventListener('keydown',event=>{
+ if(event.target.closest('#help-brief'))return;
  if((event.metaKey||event.ctrlKey)&&event.key.toLowerCase()==='k'){event.preventDefault();togglePalette();return;}
  if((event.metaKey||event.ctrlKey)&&event.key===','){event.preventDefault();openApp('settings');return;}
  if(state.palette&&event.isComposing)return;
@@ -318,6 +460,7 @@ document.addEventListener('dragleave',event=>{const lane=event.target.closest('[
 document.addEventListener('drop',event=>{const lane=event.target.closest('[data-lane]');if(lane&&state.dragTask){event.preventDefault();updateTask(state.dragTask,lane.dataset.lane);}state.dragTask=null;$$('.drag-over').forEach(el=>el.classList.remove('drag-over'));});
 document.addEventListener('dragend',()=>{state.dragTask=null;$$('.drag-over').forEach(el=>el.classList.remove('drag-over'));});
 window.addEventListener('site-language',()=>{
+ if(state.panel==='deploy')updateInspector();
  filterProjects(state.projectFilter);
  const label=$('.widget-time>span');if(label)label.textContent=dateText();
  requestAnimationFrame(updateLayout);

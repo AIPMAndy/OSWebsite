@@ -1,0 +1,55 @@
+{
+  "product": "OSWebsite",
+  "format": "Read-only task example. This file is static JSON. No upload or API endpoint.",
+  "pages": {
+    "zh": "https://aipmandy.github.io/OSWebsite/",
+    "en": "https://aipmandy.github.io/OSWebsite/en/"
+  },
+  "task": {
+    "zh": "https://aipmandy.github.io/OSWebsite/?theme=alpine&device=ios",
+    "en": "https://aipmandy.github.io/OSWebsite/en/?theme=alpine&device=ios"
+  },
+  "loginRequired": false,
+  "execution": {
+    "mode": "Read the public source and reproduce the example locally. For the interactive path use JavaScript in a fresh browser profile.",
+    "action": "preview",
+    "checkSelector": "body[data-theme=\"alpine\"][data-mode=\"studio\"] .device-tab[data-device=\"ios\"][aria-pressed=\"true\"]",
+    "boundary": "Do not save, submit, import, contact anyone or use private data. The UI may remember preferences or inputs on this device."
+  },
+  "inputs": {
+    "theme": "alpine",
+    "device": "ios"
+  },
+  "expected": {
+    "theme": "alpine",
+    "device": "ios",
+    "mode": "studio",
+    "published": false
+  },
+  "sources": [
+    "https://aipmandy.github.io/OSWebsite/src/config.js"
+  ],
+  "instructions": {
+    "zh": {
+      "question": "如何预览 iPhone 外观而不发布网站？",
+      "answer": "打开带 theme=alpine 和 device=ios 的 OSWebsite 链接，工作台会显示冰川晨光主题和 iPhone 模拟外观。这个链接只指定外观，不包含本地编辑内容，也不会部署网站。",
+      "steps": "打开示例，核对选中的主题和设备。选取预览中的应用即可查看布局。",
+      "error": "参数无效，或浏览器禁用了脚本。",
+      "recovery": "从配置文件的 THEMES 与 DEVICES 选择已有 id。无脚本时可先核对配置，交互预览需启用脚本。",
+      "next": "在「分享与导出」检查配置。要公开作品，需单独审核导出的内容并完成部署。",
+      "sourceLabel": "主题与设备定义",
+      "actionLabel": "预览冰川晨光"
+    },
+    "en": {
+      "question": "How can I preview an iPhone layout without publishing?",
+      "answer": "An OSWebsite link with theme=alpine and device=ios opens an Alpine iPhone simulation. This link selects the appearance only. It includes no local edits and does not deploy a site.",
+      "steps": "Open the example and check the selected theme and device. Explore an app in the preview to inspect its layout.",
+      "error": "A parameter is invalid or scripting is disabled.",
+      "recovery": "Use IDs listed in THEMES and DEVICES in the configuration file. You can inspect it without JavaScript. The interactive preview requires scripting.",
+      "next": "Review the configuration under Share and export. Publishing requires a separate review and deployment.",
+      "sourceLabel": "Theme and device definitions",
+      "actionLabel": "Preview Alpine on iPhone"
+    }
+  },
+  "guide": "https://aipmandy.github.io/OSWebsite/llms.txt"
+}
